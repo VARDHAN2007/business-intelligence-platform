@@ -1,0 +1,751 @@
+Order ID,Order Date,Customer ID,Product Name,Category,Quantity,Unit Price,Revenue,Cost,Profit,Region
+ORD-10001,2024-01-03,CUST-1133,Cloud Backup Annual Plan,Software,2,312.04,624.08,185.36,438.72,East
+ORD-10002,2024-01-04,CUST-1169,Ergonomic Mesh Chair,Furniture,10,391.06,3910.6,2451.59,1459.01,South
+ORD-10003,2024-01-04,CUST-1153,Wireless Noise-Canceling Headphones,Electronics,4,261.12,1044.48,626.91,417.57,North
+ORD-10004,2024-01-05,CUST-1115,Cloud Backup Annual Plan,Software,9,309.48,2785.32,785.05,2000.27,East
+ORD-10005,2024-01-05,CUST-1131,Laptop Pro 15,Electronics,7,1140.53,7983.71,5389.24,2594.47,North
+ORD-10006,2024-01-06,CUST-1080,Smart Whiteboard Kit,Office Supplies,4,198.18,792.72,422.18,370.54,West
+ORD-10007,2024-01-08,CUST-1008,Laser Toner Cartridge,Office Supplies,8,85.53,684.24,354.55,329.69,North
+ORD-10008,2024-01-10,CUST-1020,BI Analytics Suite License,Software,1,619.18,619.18,167.16,452.02,East
+ORD-10009,2024-01-10,CUST-1156,Wireless Noise-Canceling Headphones,Electronics,7,238.8,1671.6,1031.12,640.48,North
+ORD-10010,2024-01-11,CUST-1140,Laptop Pro 15,Electronics,9,1156.2,10405.8,6734.27,3671.53,West
+ORD-10011,2024-01-12,CUST-1029,USB-C Docking Station,Electronics,7,151.62,1061.34,508.22,553.12,East
+ORD-10012,2024-01-12,CUST-1043,Laptop Pro 15,Electronics,10,1235.15,12351.5,8868.57,3482.93,North
+ORD-10013,2024-01-13,CUST-1153,Laser Toner Cartridge,Office Supplies,9,92.81,835.29,418.4,416.89,West
+ORD-10014,2024-01-13,CUST-1037,Laser Toner Cartridge,Office Supplies,5,84.91,424.55,191.55,233.0,South
+ORD-10015,2024-01-13,CUST-1081,Executive Bookcase,Furniture,8,333.28,2666.24,1830.42,835.82,East
+ORD-10016,2024-01-14,CUST-1049,Wireless Noise-Canceling Headphones,Electronics,1,241.36,241.36,144.69,96.67,West
+ORD-10017,2024-01-14,CUST-1001,Laser Toner Cartridge,Office Supplies,7,85.04,595.28,291.05,304.23,West
+ORD-10018,2024-01-17,CUST-1032,Laptop Pro 15,Electronics,5,1224.13,6120.65,3890.16,2230.49,North
+ORD-10019,2024-01-18,CUST-1046,Ergonomic Mesh Chair,Furniture,10,387.39,3873.9,2429.99,1443.91,East
+ORD-10020,2024-01-19,CUST-1171,Premium Paper Ream (Box),Office Supplies,3,42.44,127.32,61.64,65.68,East
+ORD-10021,2024-01-20,CUST-1029,Executive Bookcase,Furniture,7,333.91,2337.37,1626.39,710.98,South
+ORD-10022,2024-01-21,CUST-1086,Wireless Noise-Canceling Headphones,Electronics,10,246.61,2466.1,1343.19,1122.91,North
+ORD-10023,2024-01-21,CUST-1142,Cloud Backup Annual Plan,Software,3,293.16,879.48,260.8,618.68,East
+ORD-10024,2024-01-23,CUST-1074,Premium Paper Ream (Box),Office Supplies,2,43.61,87.22,41.64,45.58,East
+ORD-10025,2024-01-24,CUST-1086,Premium Paper Ream (Box),Office Supplies,4,41.96,167.84,82.82,85.02,North
+ORD-10026,2024-01-24,CUST-1102,Standing Desk Converter,Furniture,4,281.02,1124.08,719.45,404.63,East
+ORD-10027,2024-01-25,CUST-1062,Premium Paper Ream (Box),Office Supplies,7,43.19,302.33,158.12,144.21,South
+ORD-10028,2024-01-25,CUST-1065,Executive Bookcase,Furniture,6,333.15,1998.9,1301.93,696.97,East
+ORD-10029,2024-01-27,CUST-1133,Executive Bookcase,Furniture,9,342.85,3085.65,2006.84,1078.81,East
+ORD-10030,2024-01-28,CUST-1151,Executive Bookcase,Furniture,6,322.9,1937.4,1258.13,679.27,North
+ORD-10031,2024-01-29,CUST-1014,Laptop Pro 15,Electronics,1,1240.0,1240.0,783.24,456.76,South
+ORD-10032,2024-01-30,CUST-1057,USB-C Docking Station,Electronics,8,153.8,1230.4,664.65,565.75,North
+ORD-10033,2024-01-31,CUST-1128,Standing Desk Converter,Furniture,9,288.95,2600.55,1579.39,1021.16,East
+ORD-10034,2024-02-01,CUST-1066,Wireless Noise-Canceling Headphones,Electronics,6,239.53,1437.18,894.71,542.47,West
+ORD-10035,2024-02-03,CUST-1026,Standing Desk Converter,Furniture,8,273.73,2189.84,1398.47,791.37,South
+ORD-10036,2024-02-04,CUST-1002,Laser Toner Cartridge,Office Supplies,4,90.25,361.0,165.21,195.79,South
+ORD-10037,2024-02-05,CUST-1166,Standing Desk Converter,Furniture,2,269.68,539.36,352.4,186.96,East
+ORD-10038,2024-02-06,CUST-1179,Cloud Backup Annual Plan,Software,9,309.14,2782.26,786.81,1995.45,South
+ORD-10039,2024-02-07,CUST-1008,BI Analytics Suite License,Software,4,573.84,2295.36,597.28,1698.08,South
+ORD-10040,2024-02-07,CUST-1033,Standing Desk Converter,Furniture,4,269.25,1077.0,711.23,365.77,North
+ORD-10041,2024-02-09,CUST-1180,Premium Paper Ream (Box),Office Supplies,3,43.09,129.27,64.53,64.74,South
+ORD-10042,2024-02-11,CUST-1044,Premium Paper Ream (Box),Office Supplies,3,42.17,126.51,66.73,59.78,East
+ORD-10043,2024-02-13,CUST-1111,Executive Bookcase,Furniture,7,334.6,2342.2,1586.47,755.73,South
+ORD-10044,2024-02-13,CUST-1061,Laptop Pro 15,Electronics,9,1203.74,10833.66,7772.93,3060.73,South
+ORD-10045,2024-02-14,CUST-1078,Executive Bookcase,Furniture,8,340.58,2724.64,1772.37,952.27,East
+ORD-10046,2024-02-15,CUST-1062,BI Analytics Suite License,Software,4,619.98,2479.92,619.86,1860.06,South
+ORD-10047,2024-02-16,CUST-1114,Executive Bookcase,Furniture,2,325.66,651.32,451.63,199.69,North
+ORD-10048,2024-02-16,CUST-1035,Premium Paper Ream (Box),Office Supplies,4,43.29,173.16,80.0,93.16,West
+ORD-10049,2024-02-16,CUST-1102,Laser Toner Cartridge,Office Supplies,5,87.29,436.45,212.8,223.65,North
+ORD-10050,2024-02-17,CUST-1115,Laptop Pro 15,Electronics,6,1223.34,7340.04,5376.0,1964.04,East
+ORD-10051,2024-02-17,CUST-1093,BI Analytics Suite License,Software,5,614.66,3073.3,817.91,2255.39,West
+ORD-10052,2024-02-17,CUST-1157,Laser Toner Cartridge,Office Supplies,5,91.51,457.55,206.06,251.49,East
+ORD-10053,2024-02-18,CUST-1076,Smart Whiteboard Kit,Office Supplies,5,200.06,1000.3,563.73,436.57,West
+ORD-10054,2024-02-19,CUST-1133,Cloud Backup Annual Plan,Software,9,292.67,2634.03,821.82,1812.21,South
+ORD-10055,2024-02-19,CUST-1174,Laptop Pro 15,Electronics,2,1143.96,2287.92,1624.82,663.1,West
+ORD-10056,2024-02-19,CUST-1177,Standing Desk Converter,Furniture,4,278.02,1112.08,679.73,432.35,East
+ORD-10057,2024-02-19,CUST-1048,Premium Paper Ream (Box),Office Supplies,1,44.24,44.24,23.19,21.05,West
+ORD-10058,2024-02-20,CUST-1068,Cloud Backup Annual Plan,Software,1,285.16,285.16,79.37,205.79,North
+ORD-10059,2024-02-21,CUST-1002,Cloud Backup Annual Plan,Software,7,305.38,2137.66,669.38,1468.28,East
+ORD-10060,2024-02-21,CUST-1009,BI Analytics Suite License,Software,4,617.02,2468.08,590.81,1877.27,East
+ORD-10061,2024-02-21,CUST-1048,4K UltraSharp Monitor,Electronics,9,455.27,4097.43,2628.49,1468.94,North
+ORD-10062,2024-02-21,CUST-1162,Laser Toner Cartridge,Office Supplies,7,88.12,616.84,304.21,312.63,North
+ORD-10063,2024-02-21,CUST-1163,Ergonomic Mesh Chair,Furniture,9,383.09,3447.81,2185.64,1262.17,East
+ORD-10064,2024-02-22,CUST-1050,USB-C Docking Station,Electronics,2,157.36,314.72,173.78,140.94,North
+ORD-10065,2024-02-22,CUST-1077,Laser Toner Cartridge,Office Supplies,1,87.59,87.59,43.51,44.08,West
+ORD-10066,2024-02-23,CUST-1074,Smart Whiteboard Kit,Office Supplies,8,194.95,1559.6,807.94,751.66,East
+ORD-10067,2024-02-24,CUST-1011,4K UltraSharp Monitor,Electronics,10,488.62,4886.2,3174.81,1711.39,West
+ORD-10068,2024-02-25,CUST-1025,Ergonomic Mesh Chair,Furniture,4,388.88,1555.52,913.21,642.31,North
+ORD-10069,2024-02-26,CUST-1174,Ergonomic Mesh Chair,Furniture,3,370.24,1110.72,661.45,449.27,South
+ORD-10070,2024-02-27,CUST-1173,Premium Paper Ream (Box),Office Supplies,9,43.65,392.85,204.34,188.51,South
+ORD-10071,2024-02-27,CUST-1101,Cloud Backup Annual Plan,Software,3,310.87,932.61,267.92,664.69,West
+ORD-10072,2024-02-28,CUST-1134,USB-C Docking Station,Electronics,10,159.47,1594.7,841.28,753.42,East
+ORD-10073,2024-02-28,CUST-1032,Laptop Pro 15,Electronics,3,1167.99,3503.97,2315.03,1188.94,West
+ORD-10074,2024-02-28,CUST-1102,Wireless Noise-Canceling Headphones,Electronics,1,243.6,243.6,147.89,95.71,East
+ORD-10075,2024-02-29,CUST-1107,Premium Paper Ream (Box),Office Supplies,5,43.9,219.5,118.44,101.06,East
+ORD-10076,2024-02-29,CUST-1142,Laser Toner Cartridge,Office Supplies,3,92.58,277.74,126.6,151.14,East
+ORD-10077,2024-03-03,CUST-1141,USB-C Docking Station,Electronics,2,161.43,322.86,180.12,142.74,South
+ORD-10078,2024-03-03,CUST-1173,Executive Bookcase,Furniture,10,313.73,3137.3,1909.71,1227.59,North
+ORD-10079,2024-03-04,CUST-1048,Laptop Pro 15,Electronics,3,1146.91,3440.73,2322.89,1117.84,South
+ORD-10080,2024-03-04,CUST-1021,Executive Bookcase,Furniture,9,314.23,2828.07,1804.28,1023.79,North
+ORD-10081,2024-03-05,CUST-1089,BI Analytics Suite License,Software,7,581.45,4070.15,985.31,3084.84,South
+ORD-10082,2024-03-05,CUST-1021,Ergonomic Mesh Chair,Furniture,3,369.61,1108.83,703.91,404.92,North
+ORD-10083,2024-03-06,CUST-1074,Wireless Noise-Canceling Headphones,Electronics,6,248.74,1492.44,842.5,649.94,East
+ORD-10084,2024-03-06,CUST-1047,Standing Desk Converter,Furniture,6,288.52,1731.12,1042.81,688.31,North
+ORD-10085,2024-03-06,CUST-1134,BI Analytics Suite License,Software,5,609.98,3049.9,729.32,2320.58,West
+ORD-10086,2024-03-07,CUST-1083,USB-C Docking Station,Electronics,5,151.82,759.1,408.09,351.01,North
+ORD-10087,2024-03-08,CUST-1017,Premium Paper Ream (Box),Office Supplies,1,42.41,42.41,22.63,19.78,North
+ORD-10088,2024-03-08,CUST-1020,Laptop Pro 15,Electronics,2,1142.8,2285.6,1584.09,701.51,North
+ORD-10089,2024-03-10,CUST-1089,Wireless Noise-Canceling Headphones,Electronics,6,251.25,1507.5,923.23,584.27,West
+ORD-10090,2024-03-10,CUST-1030,Laptop Pro 15,Electronics,5,1213.28,6066.4,4305.3,1761.1,West
+ORD-10091,2024-03-11,CUST-1175,USB-C Docking Station,Electronics,3,165.66,496.98,256.55,240.43,West
+ORD-10092,2024-03-11,CUST-1147,Premium Paper Ream (Box),Office Supplies,8,43.39,347.12,168.52,178.6,East
+ORD-10093,2024-03-12,CUST-1115,Wireless Noise-Canceling Headphones,Electronics,7,241.94,1693.58,968.76,724.82,North
+ORD-10094,2024-03-12,CUST-1063,USB-C Docking Station,Electronics,8,151.52,1212.16,581.82,630.34,North
+ORD-10095,2024-03-13,CUST-1149,Premium Paper Ream (Box),Office Supplies,8,44.92,359.36,186.54,172.82,West
+ORD-10096,2024-03-13,CUST-1023,USB-C Docking Station,Electronics,3,160.49,481.47,236.09,245.38,East
+ORD-10097,2024-03-13,CUST-1048,Laptop Pro 15,Electronics,2,1199.87,2399.74,1760.22,639.52,North
+ORD-10098,2024-03-14,CUST-1106,Laptop Pro 15,Electronics,6,1258.12,7548.72,4826.71,2722.01,West
+ORD-10099,2024-03-16,CUST-1033,Wireless Noise-Canceling Headphones,Electronics,9,249.9,2249.1,1329.9,919.2,North
+ORD-10100,2024-03-17,CUST-1054,USB-C Docking Station,Electronics,2,160.5,321.0,171.29,149.71,West
+ORD-10101,2024-03-17,CUST-1153,4K UltraSharp Monitor,Electronics,1,483.58,483.58,296.18,187.4,North
+ORD-10102,2024-03-17,CUST-1100,BI Analytics Suite License,Software,2,605.64,1211.28,297.79,913.49,East
+ORD-10103,2024-03-17,CUST-1130,Executive Bookcase,Furniture,8,331.2,2649.6,1793.45,856.15,South
+ORD-10104,2024-03-17,CUST-1003,Cloud Backup Annual Plan,Software,10,299.44,2994.4,940.87,2053.53,South
+ORD-10105,2024-03-17,CUST-1119,Standing Desk Converter,Furniture,5,267.67,1338.35,881.51,456.84,East
+ORD-10106,2024-03-17,CUST-1174,Ergonomic Mesh Chair,Furniture,4,375.36,1501.44,854.52,646.92,North
+ORD-10107,2024-03-18,CUST-1062,Cloud Backup Annual Plan,Software,9,311.34,2802.06,801.9,2000.16,East
+ORD-10108,2024-03-19,CUST-1069,Standing Desk Converter,Furniture,7,289.56,2026.92,1260.11,766.81,East
+ORD-10109,2024-03-19,CUST-1080,Premium Paper Ream (Box),Office Supplies,8,45.25,362.0,183.03,178.97,West
+ORD-10110,2024-03-20,CUST-1144,Wireless Noise-Canceling Headphones,Electronics,9,258.1,2322.9,1261.03,1061.87,North
+ORD-10111,2024-03-20,CUST-1178,Standing Desk Converter,Furniture,8,265.7,2125.6,1418.92,706.68,East
+ORD-10112,2024-03-22,CUST-1072,Ergonomic Mesh Chair,Furniture,7,404.08,2828.56,1648.02,1180.54,East
+ORD-10113,2024-03-23,CUST-1104,Executive Bookcase,Furniture,6,326.01,1956.06,1292.14,663.92,South
+ORD-10114,2024-03-23,CUST-1068,Cloud Backup Annual Plan,Software,4,289.93,1159.72,342.02,817.7,North
+ORD-10115,2024-03-24,CUST-1005,USB-C Docking Station,Electronics,2,161.93,323.86,164.08,159.78,North
+ORD-10116,2024-03-24,CUST-1136,Cloud Backup Annual Plan,Software,5,287.01,1435.05,456.76,978.29,North
+ORD-10117,2024-03-25,CUST-1011,Standing Desk Converter,Furniture,3,270.23,810.69,504.4,306.29,North
+ORD-10118,2024-03-25,CUST-1087,Standing Desk Converter,Furniture,1,266.31,266.31,177.25,89.06,East
+ORD-10119,2024-03-26,CUST-1025,Laser Toner Cartridge,Office Supplies,5,85.54,427.7,197.16,230.54,East
+ORD-10120,2024-03-27,CUST-1163,USB-C Docking Station,Electronics,8,164.99,1319.92,739.57,580.35,West
+ORD-10121,2024-03-28,CUST-1170,Ergonomic Mesh Chair,Furniture,10,372.34,3723.4,2104.57,1618.83,East
+ORD-10122,2024-03-29,CUST-1153,USB-C Docking Station,Electronics,9,152.59,1373.31,727.46,645.85,South
+ORD-10123,2024-03-29,CUST-1020,Executive Bookcase,Furniture,2,320.88,641.76,394.47,247.29,East
+ORD-10124,2024-03-31,CUST-1054,BI Analytics Suite License,Software,8,613.08,4904.64,1200.9,3703.74,South
+ORD-10125,2024-03-31,CUST-1109,Wireless Noise-Canceling Headphones,Electronics,8,255.78,2046.24,1131.15,915.09,North
+ORD-10126,2024-03-31,CUST-1019,Cloud Backup Annual Plan,Software,8,310.84,2486.72,717.91,1768.81,West
+ORD-10127,2024-03-31,CUST-1034,Premium Paper Ream (Box),Office Supplies,2,43.62,87.24,43.27,43.97,East
+ORD-10128,2024-03-31,CUST-1158,4K UltraSharp Monitor,Electronics,6,495.83,2974.98,1855.04,1119.94,South
+ORD-10129,2024-03-31,CUST-1007,Laser Toner Cartridge,Office Supplies,3,86.73,260.19,118.12,142.07,West
+ORD-10130,2024-04-01,CUST-1094,Cloud Backup Annual Plan,Software,4,307.29,1229.16,368.19,860.97,South
+ORD-10131,2024-04-01,CUST-1065,Ergonomic Mesh Chair,Furniture,6,386.45,2318.7,1309.25,1009.45,West
+ORD-10132,2024-04-02,CUST-1172,Wireless Noise-Canceling Headphones,Electronics,9,248.55,2236.95,1227.59,1009.36,East
+ORD-10133,2024-04-03,CUST-1069,Cloud Backup Annual Plan,Software,3,291.62,874.86,242.72,632.14,West
+ORD-10134,2024-04-03,CUST-1110,Wireless Noise-Canceling Headphones,Electronics,10,244.56,2445.6,1410.51,1035.09,South
+ORD-10135,2024-04-05,CUST-1026,Executive Bookcase,Furniture,6,318.71,1912.26,1340.14,572.12,East
+ORD-10136,2024-04-05,CUST-1028,Smart Whiteboard Kit,Office Supplies,9,198.38,1785.42,1048.07,737.35,South
+ORD-10137,2024-04-05,CUST-1119,Executive Bookcase,Furniture,1,323.82,323.82,220.4,103.42,East
+ORD-10138,2024-04-06,CUST-1039,Premium Paper Ream (Box),Office Supplies,9,45.29,407.61,217.62,189.99,South
+ORD-10139,2024-04-06,CUST-1051,USB-C Docking Station,Electronics,7,151.09,1057.63,593.38,464.25,North
+ORD-10140,2024-04-08,CUST-1024,USB-C Docking Station,Electronics,8,158.34,1266.72,622.05,644.67,East
+ORD-10141,2024-04-08,CUST-1075,Standing Desk Converter,Furniture,4,290.77,1163.08,700.24,462.84,South
+ORD-10142,2024-04-08,CUST-1108,Laser Toner Cartridge,Office Supplies,7,90.42,632.94,302.49,330.45,West
+ORD-10143,2024-04-09,CUST-1178,Executive Bookcase,Furniture,4,318.38,1273.52,851.38,422.14,North
+ORD-10144,2024-04-09,CUST-1161,BI Analytics Suite License,Software,3,595.98,1787.94,464.84,1323.1,West
+ORD-10145,2024-04-09,CUST-1066,Standing Desk Converter,Furniture,6,283.46,1700.76,1021.15,679.61,South
+ORD-10146,2024-04-10,CUST-1073,Cloud Backup Annual Plan,Software,4,306.13,1224.52,370.99,853.53,East
+ORD-10147,2024-04-12,CUST-1035,Premium Paper Ream (Box),Office Supplies,6,45.79,274.74,135.6,139.14,South
+ORD-10148,2024-04-13,CUST-1080,Premium Paper Ream (Box),Office Supplies,5,43.6,218.0,102.47,115.53,North
+ORD-10149,2024-04-15,CUST-1055,USB-C Docking Station,Electronics,7,161.47,1130.29,603.07,527.22,South
+ORD-10150,2024-04-16,CUST-1141,Laptop Pro 15,Electronics,2,1162.77,2325.54,1672.61,652.93,North
+ORD-10151,2024-04-16,CUST-1138,BI Analytics Suite License,Software,7,576.8,4037.6,973.09,3064.51,North
+ORD-10152,2024-04-17,CUST-1164,Wireless Noise-Canceling Headphones,Electronics,10,253.35,2533.5,1399.49,1134.01,South
+ORD-10153,2024-04-19,CUST-1135,Executive Bookcase,Furniture,8,343.9,2751.2,1819.77,931.43,East
+ORD-10154,2024-04-19,CUST-1176,USB-C Docking Station,Electronics,8,156.15,1249.2,639.16,610.04,East
+ORD-10155,2024-04-20,CUST-1174,Executive Bookcase,Furniture,1,325.71,325.71,224.42,101.29,South
+ORD-10156,2024-04-20,CUST-1154,Premium Paper Ream (Box),Office Supplies,9,45.92,413.28,200.76,212.52,South
+ORD-10157,2024-04-20,CUST-1146,Laser Toner Cartridge,Office Supplies,5,90.18,450.9,210.69,240.21,West
+ORD-10158,2024-04-20,CUST-1152,4K UltraSharp Monitor,Electronics,4,499.3,1997.2,1376.01,621.19,East
+ORD-10159,2024-04-20,CUST-1113,Cloud Backup Annual Plan,Software,8,306.85,2454.8,734.15,1720.65,North
+ORD-10160,2024-04-23,CUST-1053,Standing Desk Converter,Furniture,7,283.04,1981.28,1180.79,800.49,East
+ORD-10161,2024-04-27,CUST-1053,Ergonomic Mesh Chair,Furniture,5,378.06,1890.3,1191.53,698.77,North
+ORD-10162,2024-05-02,CUST-1061,BI Analytics Suite License,Software,1,569.5,569.5,149.15,420.35,West
+ORD-10163,2024-05-04,CUST-1021,4K UltraSharp Monitor,Electronics,2,492.14,984.28,591.21,393.07,West
+ORD-10164,2024-05-04,CUST-1028,Ergonomic Mesh Chair,Furniture,10,377.04,3770.4,2234.3,1536.1,East
+ORD-10165,2024-05-04,CUST-1169,BI Analytics Suite License,Software,10,627.8,6278.0,1461.43,4816.57,East
+ORD-10166,2024-05-05,CUST-1160,Wireless Noise-Canceling Headphones,Electronics,5,243.29,1216.45,723.99,492.46,North
+ORD-10167,2024-05-05,CUST-1092,Laser Toner Cartridge,Office Supplies,9,86.12,775.08,367.48,407.6,South
+ORD-10168,2024-05-07,CUST-1118,Executive Bookcase,Furniture,8,335.12,2680.96,1879.82,801.14,West
+ORD-10169,2024-05-07,CUST-1022,Laptop Pro 15,Electronics,6,1150.46,6902.76,4864.99,2037.77,South
+ORD-10170,2024-05-07,CUST-1077,Cloud Backup Annual Plan,Software,2,297.84,595.68,165.88,429.8,East
+ORD-10171,2024-05-08,CUST-1164,Smart Whiteboard Kit,Office Supplies,4,204.72,818.88,474.32,344.56,South
+ORD-10172,2024-05-08,CUST-1135,Smart Whiteboard Kit,Office Supplies,3,195.45,586.35,338.04,248.31,South
+ORD-10173,2024-05-09,CUST-1165,4K UltraSharp Monitor,Electronics,9,461.94,4157.46,2822.15,1335.31,North
+ORD-10174,2024-05-09,CUST-1013,Wireless Noise-Canceling Headphones,Electronics,3,249.84,749.52,403.62,345.9,North
+ORD-10175,2024-05-09,CUST-1061,Wireless Noise-Canceling Headphones,Electronics,5,255.84,1279.2,686.72,592.48,West
+ORD-10176,2024-05-10,CUST-1027,Premium Paper Ream (Box),Office Supplies,1,42.54,42.54,22.5,20.04,West
+ORD-10177,2024-05-11,CUST-1077,Executive Bookcase,Furniture,6,339.5,2037.0,1237.78,799.22,East
+ORD-10178,2024-05-11,CUST-1136,Ergonomic Mesh Chair,Furniture,4,379.56,1518.24,911.55,606.69,East
+ORD-10179,2024-05-11,CUST-1113,Laser Toner Cartridge,Office Supplies,5,87.82,439.1,201.3,237.8,East
+ORD-10180,2024-05-13,CUST-1016,4K UltraSharp Monitor,Electronics,8,460.75,3686.0,2236.86,1449.14,North
+ORD-10181,2024-05-14,CUST-1154,Laptop Pro 15,Electronics,9,1186.83,10681.47,7833.3,2848.17,East
+ORD-10182,2024-05-15,CUST-1071,Wireless Noise-Canceling Headphones,Electronics,10,247.72,2477.2,1523.0,954.2,West
+ORD-10183,2024-05-16,CUST-1086,Cloud Backup Annual Plan,Software,9,289.8,2608.2,747.51,1860.69,North
+ORD-10184,2024-05-16,CUST-1102,Premium Paper Ream (Box),Office Supplies,1,45.03,45.03,22.7,22.33,West
+ORD-10185,2024-05-17,CUST-1168,Ergonomic Mesh Chair,Furniture,8,370.58,2964.64,1650.56,1314.08,South
+ORD-10186,2024-05-18,CUST-1076,Premium Paper Ream (Box),Office Supplies,3,42.94,128.82,67.07,61.75,West
+ORD-10187,2024-05-20,CUST-1024,Ergonomic Mesh Chair,Furniture,6,384.54,2307.24,1333.55,973.69,South
+ORD-10188,2024-05-22,CUST-1122,Executive Bookcase,Furniture,7,331.11,2317.77,1401.95,915.82,North
+ORD-10189,2024-05-23,CUST-1141,Laptop Pro 15,Electronics,3,1246.3,3738.9,2601.96,1136.94,West
+ORD-10190,2024-05-24,CUST-1086,4K UltraSharp Monitor,Electronics,9,477.56,4298.04,2942.44,1355.6,North
+ORD-10191,2024-05-25,CUST-1055,Ergonomic Mesh Chair,Furniture,3,392.34,1177.02,671.8,505.22,North
+ORD-10192,2024-05-25,CUST-1038,Laser Toner Cartridge,Office Supplies,5,85.43,427.15,202.5,224.65,North
+ORD-10193,2024-05-26,CUST-1062,Laptop Pro 15,Electronics,2,1242.2,2484.4,1640.84,843.56,North
+ORD-10194,2024-05-26,CUST-1048,Ergonomic Mesh Chair,Furniture,4,383.45,1533.8,936.55,597.25,North
+ORD-10195,2024-05-27,CUST-1136,Smart Whiteboard Kit,Office Supplies,9,207.55,1867.95,961.59,906.36,North
+ORD-10196,2024-05-28,CUST-1022,Wireless Noise-Canceling Headphones,Electronics,5,251.98,1259.9,771.94,487.96,East
+ORD-10197,2024-05-29,CUST-1080,Wireless Noise-Canceling Headphones,Electronics,9,249.65,2246.85,1406.73,840.12,South
+ORD-10198,2024-05-30,CUST-1171,Laptop Pro 15,Electronics,5,1177.89,5889.45,4054.08,1835.37,East
+ORD-10199,2024-05-31,CUST-1096,Cloud Backup Annual Plan,Software,2,313.31,626.62,187.95,438.67,West
+ORD-10200,2024-05-31,CUST-1072,Standing Desk Converter,Furniture,9,275.67,2481.03,1559.1,921.93,North
+ORD-10201,2024-05-31,CUST-1144,Premium Paper Ream (Box),Office Supplies,4,42.65,170.6,79.89,90.71,East
+ORD-10202,2024-06-01,CUST-1074,BI Analytics Suite License,Software,7,590.53,4133.71,1022.1,3111.61,East
+ORD-10203,2024-06-02,CUST-1140,Ergonomic Mesh Chair,Furniture,10,405.84,4058.4,2392.76,1665.64,South
+ORD-10204,2024-06-02,CUST-1084,USB-C Docking Station,Electronics,4,160.08,640.32,341.42,298.9,East
+ORD-10205,2024-06-02,CUST-1096,Ergonomic Mesh Chair,Furniture,4,383.0,1532.0,901.34,630.66,North
+ORD-10206,2024-06-03,CUST-1071,Wireless Noise-Canceling Headphones,Electronics,10,254.56,2545.6,1409.01,1136.59,East
+ORD-10207,2024-06-04,CUST-1175,Smart Whiteboard Kit,Office Supplies,8,194.17,1553.36,899.02,654.34,East
+ORD-10208,2024-06-04,CUST-1010,Cloud Backup Annual Plan,Software,10,304.05,3040.5,977.17,2063.33,South
+ORD-10209,2024-06-05,CUST-1111,Wireless Noise-Canceling Headphones,Electronics,10,250.97,2509.7,1340.25,1169.45,East
+ORD-10210,2024-06-06,CUST-1005,Laptop Pro 15,Electronics,1,1206.51,1206.51,852.39,354.12,West
+ORD-10211,2024-06-06,CUST-1103,4K UltraSharp Monitor,Electronics,5,477.36,2386.8,1406.69,980.11,South
+ORD-10212,2024-06-06,CUST-1068,Smart Whiteboard Kit,Office Supplies,10,206.54,2065.4,1147.8,917.6,North
+ORD-10213,2024-06-07,CUST-1039,Laser Toner Cartridge,Office Supplies,2,91.45,182.9,87.74,95.16,West
+ORD-10214,2024-06-08,CUST-1155,Executive Bookcase,Furniture,8,344.25,2754.0,1700.63,1053.37,East
+ORD-10215,2024-06-09,CUST-1071,Cloud Backup Annual Plan,Software,9,295.25,2657.25,746.3,1910.95,South
+ORD-10216,2024-06-10,CUST-1177,Smart Whiteboard Kit,Office Supplies,7,200.28,1401.96,784.3,617.66,South
+ORD-10217,2024-06-11,CUST-1159,Cloud Backup Annual Plan,Software,4,296.54,1186.16,334.12,852.04,West
+ORD-10218,2024-06-11,CUST-1055,Smart Whiteboard Kit,Office Supplies,8,194.71,1557.68,908.04,649.64,North
+ORD-10219,2024-06-12,CUST-1105,Cloud Backup Annual Plan,Software,6,297.91,1787.46,552.55,1234.91,East
+ORD-10220,2024-06-13,CUST-1112,Wireless Noise-Canceling Headphones,Electronics,8,245.93,1967.44,1057.15,910.29,South
+ORD-10221,2024-06-13,CUST-1104,Cloud Backup Annual Plan,Software,6,290.46,1742.76,492.68,1250.08,South
+ORD-10222,2024-06-13,CUST-1171,4K UltraSharp Monitor,Electronics,6,459.69,2758.14,1738.38,1019.76,East
+ORD-10223,2024-06-14,CUST-1179,Ergonomic Mesh Chair,Furniture,10,372.69,3726.9,2290.4,1436.5,East
+ORD-10224,2024-06-15,CUST-1078,BI Analytics Suite License,Software,2,594.75,1189.5,275.29,914.21,South
+ORD-10225,2024-06-16,CUST-1037,Ergonomic Mesh Chair,Furniture,10,406.84,4068.4,2261.54,1806.86,South
+ORD-10226,2024-06-17,CUST-1009,Laser Toner Cartridge,Office Supplies,4,92.59,370.36,190.17,180.19,West
+ORD-10227,2024-06-18,CUST-1169,BI Analytics Suite License,Software,2,572.63,1145.26,301.65,843.61,South
+ORD-10228,2024-06-18,CUST-1103,Wireless Noise-Canceling Headphones,Electronics,9,259.35,2334.15,1331.55,1002.6,South
+ORD-10229,2024-06-18,CUST-1143,Cloud Backup Annual Plan,Software,1,313.02,313.02,91.06,221.96,North
+ORD-10230,2024-06-19,CUST-1017,4K UltraSharp Monitor,Electronics,2,501.24,1002.48,679.29,323.19,East
+ORD-10231,2024-06-20,CUST-1066,Executive Bookcase,Furniture,9,344.66,3101.94,2126.64,975.3,North
+ORD-10232,2024-06-20,CUST-1099,Cloud Backup Annual Plan,Software,4,307.84,1231.36,371.98,859.38,West
+ORD-10233,2024-06-20,CUST-1083,4K UltraSharp Monitor,Electronics,10,488.81,4888.1,3119.84,1768.26,South
+ORD-10234,2024-06-21,CUST-1071,Standing Desk Converter,Furniture,2,275.14,550.28,318.78,231.5,North
+ORD-10235,2024-06-21,CUST-1151,Executive Bookcase,Furniture,8,327.23,2617.84,1818.85,798.99,North
+ORD-10236,2024-06-22,CUST-1038,Premium Paper Ream (Box),Office Supplies,9,42.49,382.41,205.76,176.65,North
+ORD-10237,2024-06-22,CUST-1008,Ergonomic Mesh Chair,Furniture,6,405.97,2435.82,1573.08,862.74,North
+ORD-10238,2024-06-23,CUST-1012,4K UltraSharp Monitor,Electronics,10,462.41,4624.1,2815.06,1809.04,East
+ORD-10239,2024-06-24,CUST-1144,Ergonomic Mesh Chair,Furniture,10,390.45,3904.5,2389.92,1514.58,East
+ORD-10240,2024-06-24,CUST-1156,4K UltraSharp Monitor,Electronics,7,484.64,3392.48,2327.11,1065.37,South
+ORD-10241,2024-06-24,CUST-1112,Wireless Noise-Canceling Headphones,Electronics,1,242.18,242.18,139.07,103.11,South
+ORD-10242,2024-06-24,CUST-1098,Cloud Backup Annual Plan,Software,2,307.1,614.2,174.91,439.29,South
+ORD-10243,2024-06-25,CUST-1146,4K UltraSharp Monitor,Electronics,7,487.28,3410.96,2160.23,1250.73,East
+ORD-10244,2024-06-27,CUST-1169,4K UltraSharp Monitor,Electronics,8,463.14,3705.12,2252.87,1452.25,North
+ORD-10245,2024-06-28,CUST-1169,Premium Paper Ream (Box),Office Supplies,5,44.09,220.45,110.37,110.08,West
+ORD-10246,2024-06-28,CUST-1087,Standing Desk Converter,Furniture,6,278.62,1671.72,1023.49,648.23,North
+ORD-10247,2024-06-29,CUST-1111,Laser Toner Cartridge,Office Supplies,6,86.58,519.48,254.84,264.64,West
+ORD-10248,2024-06-29,CUST-1162,Laptop Pro 15,Electronics,5,1195.28,5976.4,4048.06,1928.34,North
+ORD-10249,2024-06-30,CUST-1163,Smart Whiteboard Kit,Office Supplies,9,201.95,1817.55,1044.72,772.83,East
+ORD-10250,2024-07-01,CUST-1114,Standing Desk Converter,Furniture,8,288.94,2311.52,1398.21,913.31,East
+ORD-10251,2024-07-01,CUST-1108,Smart Whiteboard Kit,Office Supplies,7,208.17,1457.19,784.9,672.29,East
+ORD-10252,2024-07-01,CUST-1133,Standing Desk Converter,Furniture,1,279.16,279.16,171.96,107.2,North
+ORD-10253,2024-07-02,CUST-1068,Premium Paper Ream (Box),Office Supplies,8,42.38,339.04,161.34,177.7,East
+ORD-10254,2024-07-04,CUST-1050,Premium Paper Ream (Box),Office Supplies,8,45.74,365.92,171.56,194.36,West
+ORD-10255,2024-07-04,CUST-1060,Smart Whiteboard Kit,Office Supplies,2,192.98,385.96,205.19,180.77,West
+ORD-10256,2024-07-06,CUST-1128,Executive Bookcase,Furniture,2,337.57,675.14,416.03,259.11,South
+ORD-10257,2024-07-08,CUST-1045,Smart Whiteboard Kit,Office Supplies,5,191.98,959.9,508.81,451.09,North
+ORD-10258,2024-07-09,CUST-1127,USB-C Docking Station,Electronics,9,159.8,1438.2,696.4,741.8,South
+ORD-10259,2024-07-12,CUST-1038,4K UltraSharp Monitor,Electronics,8,490.88,3927.04,2640.01,1287.03,West
+ORD-10260,2024-07-14,CUST-1065,Standing Desk Converter,Furniture,4,271.77,1087.08,639.09,447.99,South
+ORD-10261,2024-07-16,CUST-1032,Ergonomic Mesh Chair,Furniture,4,378.92,1515.68,946.04,569.64,North
+ORD-10262,2024-07-17,CUST-1079,USB-C Docking Station,Electronics,1,153.13,153.13,77.12,76.01,South
+ORD-10263,2024-07-18,CUST-1066,BI Analytics Suite License,Software,3,614.76,1844.28,492.79,1351.49,East
+ORD-10264,2024-07-18,CUST-1180,Standing Desk Converter,Furniture,7,289.24,2024.68,1278.1,746.58,West
+ORD-10265,2024-07-19,CUST-1137,Smart Whiteboard Kit,Office Supplies,10,204.8,2048.0,1119.36,928.64,North
+ORD-10266,2024-07-19,CUST-1089,Laptop Pro 15,Electronics,5,1196.27,5981.35,4007.03,1974.32,East
+ORD-10267,2024-07-19,CUST-1129,Smart Whiteboard Kit,Office Supplies,6,205.7,1234.2,636.31,597.89,East
+ORD-10268,2024-07-19,CUST-1180,4K UltraSharp Monitor,Electronics,8,495.66,3965.28,2689.2,1276.08,West
+ORD-10269,2024-07-20,CUST-1148,Wireless Noise-Canceling Headphones,Electronics,4,246.55,986.2,550.77,435.43,West
+ORD-10270,2024-07-21,CUST-1101,Premium Paper Ream (Box),Office Supplies,10,43.32,433.2,209.54,223.66,North
+ORD-10271,2024-07-21,CUST-1138,4K UltraSharp Monitor,Electronics,2,457.83,915.66,628.15,287.51,West
+ORD-10272,2024-07-21,CUST-1035,Ergonomic Mesh Chair,Furniture,7,396.05,2772.35,1577.04,1195.31,East
+ORD-10273,2024-07-23,CUST-1054,Cloud Backup Annual Plan,Software,3,311.36,934.08,264.09,669.99,East
+ORD-10274,2024-07-23,CUST-1050,Laser Toner Cartridge,Office Supplies,10,86.64,866.4,446.78,419.62,North
+ORD-10275,2024-07-23,CUST-1140,Laptop Pro 15,Electronics,5,1190.91,5954.55,3889.1,2065.45,East
+ORD-10276,2024-07-26,CUST-1151,Smart Whiteboard Kit,Office Supplies,8,196.58,1572.64,825.24,747.4,North
+ORD-10277,2024-07-26,CUST-1038,Executive Bookcase,Furniture,6,345.26,2071.56,1247.12,824.44,South
+ORD-10278,2024-07-27,CUST-1017,4K UltraSharp Monitor,Electronics,8,493.85,3950.8,2486.13,1464.67,East
+ORD-10279,2024-07-29,CUST-1102,Wireless Noise-Canceling Headphones,Electronics,4,241.25,965.0,532.43,432.57,South
+ORD-10280,2024-07-30,CUST-1116,Ergonomic Mesh Chair,Furniture,6,403.07,2418.42,1495.26,923.16,West
+ORD-10281,2024-08-03,CUST-1013,Wireless Noise-Canceling Headphones,Electronics,5,246.59,1232.95,763.55,469.4,East
+ORD-10282,2024-08-05,CUST-1018,4K UltraSharp Monitor,Electronics,10,491.19,4911.9,3127.64,1784.26,North
+ORD-10283,2024-08-08,CUST-1035,4K UltraSharp Monitor,Electronics,2,477.27,954.54,590.32,364.22,West
+ORD-10284,2024-08-09,CUST-1048,Smart Whiteboard Kit,Office Supplies,7,205.02,1435.14,760.8,674.34,North
+ORD-10285,2024-08-10,CUST-1168,USB-C Docking Station,Electronics,2,166.06,332.12,170.0,162.12,West
+ORD-10286,2024-08-10,CUST-1007,4K UltraSharp Monitor,Electronics,3,474.17,1422.51,861.16,561.35,East
+ORD-10287,2024-08-11,CUST-1111,Standing Desk Converter,Furniture,8,270.94,2167.52,1433.61,733.91,West
+ORD-10288,2024-08-11,CUST-1010,BI Analytics Suite License,Software,6,582.69,3496.14,925.42,2570.72,South
+ORD-10289,2024-08-12,CUST-1022,Wireless Noise-Canceling Headphones,Electronics,7,255.47,1788.29,975.52,812.77,West
+ORD-10290,2024-08-12,CUST-1080,Smart Whiteboard Kit,Office Supplies,10,203.54,2035.4,1186.94,848.46,South
+ORD-10291,2024-08-13,CUST-1112,Cloud Backup Annual Plan,Software,8,308.58,2468.64,770.14,1698.5,North
+ORD-10292,2024-08-15,CUST-1091,USB-C Docking Station,Electronics,4,154.84,619.36,322.34,297.02,East
+ORD-10293,2024-08-15,CUST-1144,BI Analytics Suite License,Software,4,616.18,2464.72,656.91,1807.81,East
+ORD-10294,2024-08-16,CUST-1095,4K UltraSharp Monitor,Electronics,3,487.52,1462.56,889.39,573.17,East
+ORD-10295,2024-08-16,CUST-1029,Standing Desk Converter,Furniture,10,285.19,2851.9,1886.39,965.51,South
+ORD-10296,2024-08-16,CUST-1086,Cloud Backup Annual Plan,Software,7,303.13,2121.91,686.14,1435.77,North
+ORD-10297,2024-08-16,CUST-1093,Premium Paper Ream (Box),Office Supplies,5,45.65,228.25,110.18,118.07,South
+ORD-10298,2024-08-16,CUST-1160,Smart Whiteboard Kit,Office Supplies,5,208.55,1042.75,555.28,487.47,East
+ORD-10299,2024-08-17,CUST-1169,4K UltraSharp Monitor,Electronics,4,484.09,1936.36,1270.69,665.67,North
+ORD-10300,2024-08-20,CUST-1129,Smart Whiteboard Kit,Office Supplies,10,193.43,1934.3,1074.68,859.62,South
+ORD-10301,2024-08-22,CUST-1136,Standing Desk Converter,Furniture,1,274.77,274.77,180.31,94.46,South
+ORD-10302,2024-08-24,CUST-1010,Laptop Pro 15,Electronics,9,1252.37,11271.33,7970.72,3300.61,North
+ORD-10303,2024-08-24,CUST-1054,Executive Bookcase,Furniture,9,337.1,3033.9,2093.73,940.17,South
+ORD-10304,2024-08-24,CUST-1045,4K UltraSharp Monitor,Electronics,8,492.38,3939.04,2412.38,1526.66,North
+ORD-10305,2024-08-25,CUST-1067,Ergonomic Mesh Chair,Furniture,10,397.17,3971.7,2434.71,1536.99,South
+ORD-10306,2024-08-25,CUST-1081,Laser Toner Cartridge,Office Supplies,2,88.79,177.58,87.15,90.43,North
+ORD-10307,2024-08-25,CUST-1175,Laptop Pro 15,Electronics,9,1236.38,11127.42,7384.52,3742.9,North
+ORD-10308,2024-08-25,CUST-1163,Executive Bookcase,Furniture,2,344.54,689.08,478.14,210.94,South
+ORD-10309,2024-08-25,CUST-1034,Smart Whiteboard Kit,Office Supplies,2,193.26,386.52,198.64,187.88,North
+ORD-10310,2024-08-25,CUST-1014,Wireless Noise-Canceling Headphones,Electronics,1,261.2,261.2,142.59,118.61,West
+ORD-10311,2024-08-26,CUST-1074,Laser Toner Cartridge,Office Supplies,6,91.44,548.64,268.86,279.78,East
+ORD-10312,2024-08-26,CUST-1129,BI Analytics Suite License,Software,10,600.33,6003.3,1488.19,4515.11,South
+ORD-10313,2024-08-27,CUST-1141,4K UltraSharp Monitor,Electronics,5,463.18,2315.9,1552.51,763.39,North
+ORD-10314,2024-08-28,CUST-1152,USB-C Docking Station,Electronics,8,154.97,1239.76,627.16,612.6,East
+ORD-10315,2024-08-28,CUST-1038,Premium Paper Ream (Box),Office Supplies,9,42.14,379.26,197.67,181.59,North
+ORD-10316,2024-08-28,CUST-1164,USB-C Docking Station,Electronics,7,162.0,1134.0,570.34,563.66,East
+ORD-10317,2024-08-29,CUST-1081,4K UltraSharp Monitor,Electronics,3,481.6,1444.8,942.7,502.1,East
+ORD-10318,2024-08-30,CUST-1125,Premium Paper Ream (Box),Office Supplies,4,42.39,169.56,87.15,82.41,East
+ORD-10319,2024-08-31,CUST-1079,Premium Paper Ream (Box),Office Supplies,1,43.77,43.77,21.57,22.2,North
+ORD-10320,2024-08-31,CUST-1134,Wireless Noise-Canceling Headphones,Electronics,9,247.53,2227.77,1237.75,990.02,West
+ORD-10321,2024-09-01,CUST-1098,Standing Desk Converter,Furniture,6,286.27,1717.62,1060.25,657.37,East
+ORD-10322,2024-09-01,CUST-1089,Standing Desk Converter,Furniture,10,290.94,2909.4,1812.1,1097.3,East
+ORD-10323,2024-09-01,CUST-1121,Cloud Backup Annual Plan,Software,8,286.2,2289.6,688.6,1601.0,West
+ORD-10324,2024-09-02,CUST-1085,Standing Desk Converter,Furniture,6,278.82,1672.92,1113.91,559.01,South
+ORD-10325,2024-09-03,CUST-1106,Premium Paper Ream (Box),Office Supplies,2,42.75,85.5,39.98,45.52,South
+ORD-10326,2024-09-03,CUST-1133,Laptop Pro 15,Electronics,6,1231.28,7387.68,4647.57,2740.11,East
+ORD-10327,2024-09-05,CUST-1073,Cloud Backup Annual Plan,Software,2,312.19,624.38,177.34,447.04,South
+ORD-10328,2024-09-06,CUST-1075,Premium Paper Ream (Box),Office Supplies,4,44.62,178.48,92.95,85.53,North
+ORD-10329,2024-09-06,CUST-1089,4K UltraSharp Monitor,Electronics,10,479.01,4790.1,3191.28,1598.82,West
+ORD-10330,2024-09-07,CUST-1052,BI Analytics Suite License,Software,8,582.46,4659.68,1118.4,3541.28,North
+ORD-10331,2024-09-08,CUST-1020,Premium Paper Ream (Box),Office Supplies,6,46.17,277.02,149.38,127.64,East
+ORD-10332,2024-09-08,CUST-1168,Executive Bookcase,Furniture,5,340.84,1704.2,1055.24,648.96,South
+ORD-10333,2024-09-08,CUST-1044,Laser Toner Cartridge,Office Supplies,9,87.25,785.25,373.29,411.96,West
+ORD-10334,2024-09-09,CUST-1144,Cloud Backup Annual Plan,Software,6,311.14,1866.84,539.36,1327.48,South
+ORD-10335,2024-09-10,CUST-1104,Premium Paper Ream (Box),Office Supplies,6,44.27,265.62,132.93,132.69,South
+ORD-10336,2024-09-10,CUST-1061,Premium Paper Ream (Box),Office Supplies,9,45.1,405.9,197.45,208.45,North
+ORD-10337,2024-09-10,CUST-1011,Standing Desk Converter,Furniture,2,288.78,577.56,355.01,222.55,East
+ORD-10338,2024-09-10,CUST-1004,4K UltraSharp Monitor,Electronics,2,481.59,963.18,598.32,364.86,North
+ORD-10339,2024-09-11,CUST-1002,USB-C Docking Station,Electronics,7,155.42,1087.94,526.35,561.59,East
+ORD-10340,2024-09-12,CUST-1153,Laptop Pro 15,Electronics,1,1141.65,1141.65,733.52,408.13,East
+ORD-10341,2024-09-12,CUST-1082,4K UltraSharp Monitor,Electronics,5,476.26,2381.3,1419.62,961.68,West
+ORD-10342,2024-09-12,CUST-1033,Smart Whiteboard Kit,Office Supplies,6,189.27,1135.62,664.95,470.67,South
+ORD-10343,2024-09-13,CUST-1026,Laser Toner Cartridge,Office Supplies,2,86.35,172.7,85.02,87.68,East
+ORD-10344,2024-09-13,CUST-1089,Laser Toner Cartridge,Office Supplies,9,93.03,837.27,389.05,448.22,South
+ORD-10345,2024-09-14,CUST-1019,Smart Whiteboard Kit,Office Supplies,4,193.52,774.08,394.82,379.26,East
+ORD-10346,2024-09-14,CUST-1080,Ergonomic Mesh Chair,Furniture,4,370.27,1481.08,909.12,571.96,East
+ORD-10347,2024-09-15,CUST-1009,Premium Paper Ream (Box),Office Supplies,8,45.37,362.96,187.63,175.33,South
+ORD-10348,2024-09-17,CUST-1045,Wireless Noise-Canceling Headphones,Electronics,7,251.57,1760.99,946.62,814.37,North
+ORD-10349,2024-09-17,CUST-1026,Executive Bookcase,Furniture,5,326.17,1630.85,1005.21,625.64,West
+ORD-10350,2024-09-17,CUST-1168,Smart Whiteboard Kit,Office Supplies,7,193.06,1351.42,685.94,665.48,West
+ORD-10351,2024-09-18,CUST-1129,Executive Bookcase,Furniture,10,312.95,3129.5,2119.78,1009.72,West
+ORD-10352,2024-09-20,CUST-1100,Cloud Backup Annual Plan,Software,2,313.07,626.14,175.16,450.98,West
+ORD-10353,2024-09-20,CUST-1115,Laptop Pro 15,Electronics,7,1212.76,8489.32,5696.31,2793.01,North
+ORD-10354,2024-09-23,CUST-1014,Executive Bookcase,Furniture,8,336.89,2695.12,1816.23,878.89,West
+ORD-10355,2024-09-24,CUST-1168,Executive Bookcase,Furniture,5,329.32,1646.6,1038.13,608.47,East
+ORD-10356,2024-09-24,CUST-1032,Cloud Backup Annual Plan,Software,10,295.08,2950.8,845.52,2105.28,South
+ORD-10357,2024-09-24,CUST-1171,Premium Paper Ream (Box),Office Supplies,10,45.03,450.3,214.89,235.41,South
+ORD-10358,2024-09-25,CUST-1044,BI Analytics Suite License,Software,8,620.07,4960.56,1263.68,3696.88,West
+ORD-10359,2024-09-26,CUST-1098,Wireless Noise-Canceling Headphones,Electronics,3,253.8,761.4,476.04,285.36,North
+ORD-10360,2024-09-26,CUST-1062,Wireless Noise-Canceling Headphones,Electronics,9,253.34,2280.06,1231.71,1048.35,South
+ORD-10361,2024-09-26,CUST-1005,Smart Whiteboard Kit,Office Supplies,8,194.72,1557.76,834.16,723.6,South
+ORD-10362,2024-09-27,CUST-1081,BI Analytics Suite License,Software,1,619.53,619.53,166.11,453.42,East
+ORD-10363,2024-09-27,CUST-1051,4K UltraSharp Monitor,Electronics,2,497.45,994.9,635.64,359.26,North
+ORD-10364,2024-09-28,CUST-1009,Wireless Noise-Canceling Headphones,Electronics,2,253.67,507.34,284.21,223.13,North
+ORD-10365,2024-09-29,CUST-1049,4K UltraSharp Monitor,Electronics,5,474.9,2374.5,1525.0,849.5,North
+ORD-10366,2024-09-29,CUST-1068,USB-C Docking Station,Electronics,4,160.82,643.28,342.61,300.67,North
+ORD-10367,2024-09-30,CUST-1059,Ergonomic Mesh Chair,Furniture,1,379.21,379.21,225.94,153.27,East
+ORD-10368,2024-09-30,CUST-1096,Ergonomic Mesh Chair,Furniture,9,384.25,3458.25,2106.0,1352.25,North
+ORD-10369,2024-09-30,CUST-1133,Premium Paper Ream (Box),Office Supplies,6,43.32,259.92,128.32,131.6,East
+ORD-10370,2024-09-30,CUST-1005,Wireless Noise-Canceling Headphones,Electronics,4,260.02,1040.08,613.03,427.05,East
+ORD-10371,2024-10-01,CUST-1049,BI Analytics Suite License,Software,3,616.22,1848.66,471.95,1376.71,West
+ORD-10372,2024-10-02,CUST-1081,Cloud Backup Annual Plan,Software,4,285.32,1141.28,344.96,796.32,North
+ORD-10373,2024-10-02,CUST-1015,Smart Whiteboard Kit,Office Supplies,4,208.7,834.8,423.6,411.2,West
+ORD-10374,2024-10-03,CUST-1087,Standing Desk Converter,Furniture,1,274.09,274.09,182.93,91.16,South
+ORD-10375,2024-10-03,CUST-1178,Laptop Pro 15,Electronics,2,1145.25,2290.5,1668.54,621.96,South
+ORD-10376,2024-10-03,CUST-1077,USB-C Docking Station,Electronics,6,152.49,914.94,508.51,406.43,South
+ORD-10377,2024-10-03,CUST-1131,Cloud Backup Annual Plan,Software,10,291.79,2917.9,876.01,2041.89,South
+ORD-10378,2024-10-05,CUST-1154,BI Analytics Suite License,Software,5,585.79,2928.95,719.34,2209.61,South
+ORD-10379,2024-10-07,CUST-1036,BI Analytics Suite License,Software,10,580.22,5802.2,1404.46,4397.74,South
+ORD-10380,2024-10-08,CUST-1123,Laptop Pro 15,Electronics,8,1163.05,9304.4,6004.39,3300.01,East
+ORD-10381,2024-10-08,CUST-1055,Ergonomic Mesh Chair,Furniture,3,383.37,1150.11,673.38,476.73,South
+ORD-10382,2024-10-09,CUST-1154,Laser Toner Cartridge,Office Supplies,2,87.77,175.54,85.23,90.31,North
+ORD-10383,2024-10-10,CUST-1102,Laptop Pro 15,Electronics,10,1180.13,11801.3,7432.94,4368.36,North
+ORD-10384,2024-10-10,CUST-1135,Standing Desk Converter,Furniture,7,271.7,1901.9,1109.51,792.39,East
+ORD-10385,2024-10-11,CUST-1075,BI Analytics Suite License,Software,10,605.38,6053.8,1564.39,4489.41,West
+ORD-10386,2024-10-11,CUST-1030,Laser Toner Cartridge,Office Supplies,6,87.59,525.54,253.03,272.51,South
+ORD-10387,2024-10-11,CUST-1014,Smart Whiteboard Kit,Office Supplies,2,201.25,402.5,204.17,198.33,North
+ORD-10388,2024-10-12,CUST-1020,Cloud Backup Annual Plan,Software,10,285.23,2852.3,820.13,2032.17,North
+ORD-10389,2024-10-13,CUST-1165,Smart Whiteboard Kit,Office Supplies,1,194.61,194.61,101.78,92.83,South
+ORD-10390,2024-10-13,CUST-1060,Ergonomic Mesh Chair,Furniture,4,382.74,1530.96,858.28,672.68,North
+ORD-10391,2024-10-14,CUST-1064,4K UltraSharp Monitor,Electronics,3,491.29,1473.87,1017.35,456.52,South
+ORD-10392,2024-10-17,CUST-1057,Cloud Backup Annual Plan,Software,10,299.95,2999.5,939.29,2060.21,East
+ORD-10393,2024-10-17,CUST-1022,Laser Toner Cartridge,Office Supplies,9,92.52,832.68,395.49,437.19,East
+ORD-10394,2024-10-18,CUST-1168,Smart Whiteboard Kit,Office Supplies,1,195.19,195.19,100.39,94.8,West
+ORD-10395,2024-10-18,CUST-1025,Standing Desk Converter,Furniture,8,267.65,2141.2,1360.73,780.47,East
+ORD-10396,2024-10-18,CUST-1109,Laptop Pro 15,Electronics,9,1234.88,11113.92,7988.98,3124.94,North
+ORD-10397,2024-10-19,CUST-1119,Smart Whiteboard Kit,Office Supplies,3,197.29,591.87,301.7,290.17,North
+ORD-10398,2024-10-20,CUST-1077,Standing Desk Converter,Furniture,9,276.01,2484.09,1633.63,850.46,North
+ORD-10399,2024-10-20,CUST-1134,BI Analytics Suite License,Software,9,594.57,5351.13,1300.93,4050.2,South
+ORD-10400,2024-10-22,CUST-1091,Executive Bookcase,Furniture,4,321.02,1284.08,788.15,495.93,South
+ORD-10401,2024-10-23,CUST-1174,Premium Paper Ream (Box),Office Supplies,6,43.62,261.72,137.64,124.08,West
+ORD-10402,2024-10-23,CUST-1175,USB-C Docking Station,Electronics,5,163.53,817.65,448.18,369.47,North
+ORD-10403,2024-10-25,CUST-1055,Cloud Backup Annual Plan,Software,6,289.13,1734.78,546.93,1187.85,North
+ORD-10404,2024-10-25,CUST-1021,Premium Paper Ream (Box),Office Supplies,10,45.89,458.9,231.79,227.11,East
+ORD-10405,2024-10-25,CUST-1003,USB-C Docking Station,Electronics,1,160.56,160.56,87.71,72.85,South
+ORD-10406,2024-10-26,CUST-1120,Laptop Pro 15,Electronics,1,1170.05,1170.05,747.09,422.96,West
+ORD-10407,2024-10-26,CUST-1022,USB-C Docking Station,Electronics,9,154.01,1386.09,700.39,685.7,East
+ORD-10408,2024-10-29,CUST-1029,Premium Paper Ream (Box),Office Supplies,5,43.75,218.75,102.45,116.3,West
+ORD-10409,2024-10-29,CUST-1139,Smart Whiteboard Kit,Office Supplies,5,206.41,1032.05,566.03,466.02,North
+ORD-10410,2024-10-30,CUST-1168,Cloud Backup Annual Plan,Software,6,287.46,1724.76,554.48,1170.28,South
+ORD-10411,2024-10-30,CUST-1056,USB-C Docking Station,Electronics,4,158.24,632.96,324.72,308.24,West
+ORD-10412,2024-10-30,CUST-1127,4K UltraSharp Monitor,Electronics,5,467.18,2335.9,1391.44,944.46,North
+ORD-10413,2024-10-30,CUST-1081,Wireless Noise-Canceling Headphones,Electronics,7,244.99,1714.93,1019.4,695.53,West
+ORD-10414,2024-10-30,CUST-1158,Wireless Noise-Canceling Headphones,Electronics,5,255.19,1275.95,697.01,578.94,South
+ORD-10415,2024-10-31,CUST-1151,Cloud Backup Annual Plan,Software,4,300.11,1200.44,348.43,852.01,South
+ORD-10416,2024-11-01,CUST-1070,Laptop Pro 15,Electronics,7,1169.57,8186.99,5297.22,2889.77,North
+ORD-10417,2024-11-04,CUST-1125,USB-C Docking Station,Electronics,7,157.22,1100.54,558.12,542.42,East
+ORD-10418,2024-11-05,CUST-1106,Executive Bookcase,Furniture,3,325.01,975.03,681.04,293.99,South
+ORD-10419,2024-11-05,CUST-1128,Wireless Noise-Canceling Headphones,Electronics,10,256.31,2563.1,1381.64,1181.46,East
+ORD-10420,2024-11-05,CUST-1083,Standing Desk Converter,Furniture,9,292.58,2633.22,1526.23,1106.99,East
+ORD-10421,2024-11-06,CUST-1015,Laptop Pro 15,Electronics,2,1229.16,2458.32,1673.71,784.61,West
+ORD-10422,2024-11-07,CUST-1111,Laser Toner Cartridge,Office Supplies,10,90.15,901.5,450.35,451.15,West
+ORD-10423,2024-11-08,CUST-1128,Executive Bookcase,Furniture,9,313.75,2823.75,1851.94,971.81,West
+ORD-10424,2024-11-08,CUST-1076,4K UltraSharp Monitor,Electronics,5,486.11,2430.55,1477.92,952.63,South
+ORD-10425,2024-11-09,CUST-1090,Laser Toner Cartridge,Office Supplies,8,86.37,690.96,310.09,380.87,East
+ORD-10426,2024-11-10,CUST-1053,BI Analytics Suite License,Software,3,581.02,1743.06,468.68,1274.38,East
+ORD-10427,2024-11-11,CUST-1125,Premium Paper Ream (Box),Office Supplies,7,43.15,302.05,146.17,155.88,East
+ORD-10428,2024-11-12,CUST-1001,Laptop Pro 15,Electronics,9,1144.23,10298.07,7259.82,3038.25,West
+ORD-10429,2024-11-12,CUST-1158,USB-C Docking Station,Electronics,8,158.55,1268.4,658.1,610.3,South
+ORD-10430,2024-11-13,CUST-1078,Standing Desk Converter,Furniture,6,279.61,1677.66,1056.49,621.17,West
+ORD-10431,2024-11-13,CUST-1001,Premium Paper Ream (Box),Office Supplies,10,42.15,421.5,206.86,214.64,South
+ORD-10432,2024-11-13,CUST-1032,4K UltraSharp Monitor,Electronics,3,468.82,1406.46,938.17,468.29,South
+ORD-10433,2024-11-15,CUST-1005,Premium Paper Ream (Box),Office Supplies,10,41.94,419.4,195.17,224.23,North
+ORD-10434,2024-11-17,CUST-1178,Ergonomic Mesh Chair,Furniture,4,379.77,1519.08,869.01,650.07,North
+ORD-10435,2024-11-18,CUST-1028,Wireless Noise-Canceling Headphones,Electronics,6,248.95,1493.7,877.5,616.2,West
+ORD-10436,2024-11-19,CUST-1078,Ergonomic Mesh Chair,Furniture,8,374.94,2999.52,1854.35,1145.17,West
+ORD-10437,2024-11-19,CUST-1059,Smart Whiteboard Kit,Office Supplies,4,200.35,801.4,410.38,391.02,North
+ORD-10438,2024-11-20,CUST-1052,4K UltraSharp Monitor,Electronics,10,489.92,4899.2,3247.74,1651.46,North
+ORD-10439,2024-11-21,CUST-1055,Cloud Backup Annual Plan,Software,9,309.03,2781.27,779.5,2001.77,North
+ORD-10440,2024-11-22,CUST-1043,Laptop Pro 15,Electronics,8,1241.4,9931.2,6805.38,3125.82,South
+ORD-10441,2024-11-22,CUST-1161,USB-C Docking Station,Electronics,8,158.82,1270.56,660.76,609.8,North
+ORD-10442,2024-11-22,CUST-1010,Cloud Backup Annual Plan,Software,10,308.89,3088.9,923.36,2165.54,West
+ORD-10443,2024-11-23,CUST-1149,Wireless Noise-Canceling Headphones,Electronics,7,253.61,1775.27,990.66,784.61,South
+ORD-10444,2024-11-23,CUST-1084,Standing Desk Converter,Furniture,3,279.6,838.8,505.65,333.15,South
+ORD-10445,2024-11-23,CUST-1146,Smart Whiteboard Kit,Office Supplies,3,196.31,588.93,305.77,283.16,East
+ORD-10446,2024-11-25,CUST-1125,BI Analytics Suite License,Software,5,577.06,2885.3,761.45,2123.85,North
+ORD-10447,2024-11-25,CUST-1054,Standing Desk Converter,Furniture,2,265.29,530.58,305.13,225.45,West
+ORD-10448,2024-11-26,CUST-1135,Smart Whiteboard Kit,Office Supplies,4,189.94,759.76,389.24,370.52,East
+ORD-10449,2024-11-27,CUST-1056,Ergonomic Mesh Chair,Furniture,8,383.52,3068.16,1696.85,1371.31,West
+ORD-10450,2024-11-28,CUST-1035,Premium Paper Ream (Box),Office Supplies,4,42.93,171.72,80.69,91.03,East
+ORD-10451,2024-12-01,CUST-1085,Premium Paper Ream (Box),Office Supplies,6,45.29,271.74,141.37,130.37,East
+ORD-10452,2024-12-02,CUST-1101,BI Analytics Suite License,Software,6,583.86,3503.16,847.4,2655.76,South
+ORD-10453,2024-12-02,CUST-1090,Executive Bookcase,Furniture,10,334.98,3349.8,2342.71,1007.09,South
+ORD-10454,2024-12-03,CUST-1020,Standing Desk Converter,Furniture,4,278.64,1114.56,661.92,452.64,South
+ORD-10455,2024-12-03,CUST-1018,Wireless Noise-Canceling Headphones,Electronics,1,259.74,259.74,141.58,118.16,East
+ORD-10456,2024-12-06,CUST-1163,4K UltraSharp Monitor,Electronics,2,459.69,919.38,609.65,309.73,North
+ORD-10457,2024-12-06,CUST-1011,Laptop Pro 15,Electronics,7,1214.78,8503.46,6020.45,2483.01,East
+ORD-10458,2024-12-09,CUST-1059,Smart Whiteboard Kit,Office Supplies,5,200.71,1003.55,569.37,434.18,West
+ORD-10459,2024-12-09,CUST-1121,Laptop Pro 15,Electronics,6,1218.7,7312.2,4922.28,2389.92,West
+ORD-10460,2024-12-09,CUST-1037,Smart Whiteboard Kit,Office Supplies,1,192.24,192.24,106.4,85.84,South
+ORD-10461,2024-12-10,CUST-1154,BI Analytics Suite License,Software,6,571.99,3431.94,844.84,2587.1,East
+ORD-10462,2024-12-10,CUST-1130,Executive Bookcase,Furniture,7,334.18,2339.26,1554.96,784.3,East
+ORD-10463,2024-12-11,CUST-1140,Smart Whiteboard Kit,Office Supplies,7,199.75,1398.25,782.1,616.15,North
+ORD-10464,2024-12-12,CUST-1158,Wireless Noise-Canceling Headphones,Electronics,10,249.68,2496.8,1489.63,1007.17,North
+ORD-10465,2024-12-12,CUST-1162,Ergonomic Mesh Chair,Furniture,6,378.18,2269.08,1412.42,856.66,East
+ORD-10466,2024-12-12,CUST-1061,Smart Whiteboard Kit,Office Supplies,3,200.82,602.46,328.5,273.96,West
+ORD-10467,2024-12-13,CUST-1060,Laptop Pro 15,Electronics,8,1201.37,9610.96,6397.67,3213.29,North
+ORD-10468,2024-12-13,CUST-1068,Laptop Pro 15,Electronics,2,1162.19,2324.38,1692.9,631.48,South
+ORD-10469,2024-12-13,CUST-1007,Cloud Backup Annual Plan,Software,3,287.21,861.63,251.8,609.83,South
+ORD-10470,2024-12-14,CUST-1145,Smart Whiteboard Kit,Office Supplies,9,204.42,1839.78,948.87,890.91,East
+ORD-10471,2024-12-14,CUST-1174,BI Analytics Suite License,Software,10,593.14,5931.4,1376.31,4555.09,West
+ORD-10472,2024-12-15,CUST-1100,Cloud Backup Annual Plan,Software,10,299.66,2996.6,857.52,2139.08,East
+ORD-10473,2024-12-17,CUST-1140,Laser Toner Cartridge,Office Supplies,5,84.85,424.25,209.6,214.65,West
+ORD-10474,2024-12-17,CUST-1010,Cloud Backup Annual Plan,Software,9,292.34,2631.06,844.93,1786.13,West
+ORD-10475,2024-12-18,CUST-1123,Laptop Pro 15,Electronics,6,1216.06,7296.36,4931.84,2364.52,North
+ORD-10476,2024-12-21,CUST-1042,Standing Desk Converter,Furniture,8,267.75,2142.0,1399.57,742.43,North
+ORD-10477,2024-12-22,CUST-1064,Laptop Pro 15,Electronics,3,1204.83,3614.49,2345.83,1268.66,East
+ORD-10478,2024-12-22,CUST-1113,Wireless Noise-Canceling Headphones,Electronics,8,245.72,1965.76,1215.34,750.42,North
+ORD-10479,2024-12-23,CUST-1046,Cloud Backup Annual Plan,Software,10,311.03,3110.3,982.22,2128.08,East
+ORD-10480,2024-12-24,CUST-1125,Premium Paper Ream (Box),Office Supplies,6,44.61,267.66,123.48,144.18,West
+ORD-10481,2024-12-25,CUST-1060,BI Analytics Suite License,Software,6,615.86,3695.16,905.65,2789.51,South
+ORD-10482,2024-12-26,CUST-1079,Laptop Pro 15,Electronics,1,1199.86,1199.86,794.98,404.88,North
+ORD-10483,2024-12-27,CUST-1080,Wireless Noise-Canceling Headphones,Electronics,6,245.89,1475.34,920.04,555.3,South
+ORD-10484,2024-12-27,CUST-1098,4K UltraSharp Monitor,Electronics,6,469.13,2814.78,1801.25,1013.53,East
+ORD-10485,2024-12-28,CUST-1179,Smart Whiteboard Kit,Office Supplies,10,194.73,1947.3,1104.05,843.25,North
+ORD-10486,2024-12-28,CUST-1006,Laptop Pro 15,Electronics,9,1194.65,10751.85,7448.91,3302.94,East
+ORD-10487,2024-12-28,CUST-1059,Wireless Noise-Canceling Headphones,Electronics,8,249.41,1995.28,1176.51,818.77,North
+ORD-10488,2024-12-28,CUST-1118,Ergonomic Mesh Chair,Furniture,5,373.44,1867.2,1209.15,658.05,North
+ORD-10489,2024-12-29,CUST-1067,Premium Paper Ream (Box),Office Supplies,6,45.1,270.6,142.37,128.23,East
+ORD-10490,2024-12-29,CUST-1155,Executive Bookcase,Furniture,9,335.47,3019.23,1843.9,1175.33,West
+ORD-10491,2024-12-30,CUST-1130,Ergonomic Mesh Chair,Furniture,1,402.08,402.08,224.91,177.17,North
+ORD-10492,2024-12-31,CUST-1061,4K UltraSharp Monitor,Electronics,9,476.38,4287.42,2597.31,1690.11,South
+ORD-10493,2025-01-01,CUST-1141,Wireless Noise-Canceling Headphones,Electronics,5,255.66,1278.3,788.05,490.25,North
+ORD-10494,2025-01-01,CUST-1165,Premium Paper Ream (Box),Office Supplies,8,43.1,344.8,161.06,183.74,South
+ORD-10495,2025-01-02,CUST-1151,Cloud Backup Annual Plan,Software,10,312.47,3124.7,924.09,2200.61,South
+ORD-10496,2025-01-02,CUST-1006,Laser Toner Cartridge,Office Supplies,5,91.26,456.3,206.55,249.75,East
+ORD-10497,2025-01-02,CUST-1055,Smart Whiteboard Kit,Office Supplies,3,202.3,606.9,325.85,281.05,East
+ORD-10498,2025-01-05,CUST-1140,BI Analytics Suite License,Software,4,598.57,2394.28,576.65,1817.63,South
+ORD-10499,2025-01-05,CUST-1165,USB-C Docking Station,Electronics,2,164.74,329.48,180.19,149.29,West
+ORD-10500,2025-01-05,CUST-1042,BI Analytics Suite License,Software,4,626.53,2506.12,669.82,1836.3,East
+ORD-10501,2025-01-06,CUST-1011,Wireless Noise-Canceling Headphones,Electronics,5,250.5,1252.5,708.16,544.34,North
+ORD-10502,2025-01-07,CUST-1090,USB-C Docking Station,Electronics,6,152.36,914.16,504.86,409.3,East
+ORD-10503,2025-01-08,CUST-1111,Laser Toner Cartridge,Office Supplies,6,88.36,530.16,253.03,277.13,West
+ORD-10504,2025-01-08,CUST-1129,4K UltraSharp Monitor,Electronics,8,464.55,3716.4,2477.44,1238.96,East
+ORD-10505,2025-01-08,CUST-1062,USB-C Docking Station,Electronics,9,155.68,1401.12,773.07,628.05,East
+ORD-10506,2025-01-10,CUST-1153,Laser Toner Cartridge,Office Supplies,2,90.46,180.92,93.69,87.23,South
+ORD-10507,2025-01-10,CUST-1164,4K UltraSharp Monitor,Electronics,9,490.72,4416.48,2805.23,1611.25,South
+ORD-10508,2025-01-10,CUST-1020,Cloud Backup Annual Plan,Software,6,300.96,1805.76,517.96,1287.8,West
+ORD-10509,2025-01-12,CUST-1033,Laser Toner Cartridge,Office Supplies,4,88.06,352.24,162.2,190.04,East
+ORD-10510,2025-01-14,CUST-1013,Standing Desk Converter,Furniture,7,290.03,2030.21,1273.8,756.41,South
+ORD-10511,2025-01-15,CUST-1090,USB-C Docking Station,Electronics,7,158.16,1107.12,566.37,540.75,East
+ORD-10512,2025-01-15,CUST-1085,Standing Desk Converter,Furniture,2,279.03,558.06,363.59,194.47,East
+ORD-10513,2025-01-16,CUST-1050,Laptop Pro 15,Electronics,4,1235.04,4940.16,3549.39,1390.77,East
+ORD-10514,2025-01-16,CUST-1134,Wireless Noise-Canceling Headphones,Electronics,8,243.65,1949.2,1083.29,865.91,East
+ORD-10515,2025-01-17,CUST-1070,4K UltraSharp Monitor,Electronics,3,479.53,1438.59,986.79,451.8,West
+ORD-10516,2025-01-18,CUST-1158,Ergonomic Mesh Chair,Furniture,5,407.94,2039.7,1158.39,881.31,East
+ORD-10517,2025-01-18,CUST-1154,Executive Bookcase,Furniture,1,325.49,325.49,224.12,101.37,South
+ORD-10518,2025-01-20,CUST-1147,Laser Toner Cartridge,Office Supplies,8,88.0,704.0,349.25,354.75,South
+ORD-10519,2025-01-20,CUST-1101,Executive Bookcase,Furniture,9,320.12,2881.08,1773.94,1107.14,West
+ORD-10520,2025-01-22,CUST-1045,Premium Paper Ream (Box),Office Supplies,4,42.89,171.56,80.83,90.73,West
+ORD-10521,2025-01-26,CUST-1073,Cloud Backup Annual Plan,Software,3,299.1,897.3,290.33,606.97,East
+ORD-10522,2025-01-27,CUST-1146,Laptop Pro 15,Electronics,10,1200.47,12004.7,7974.18,4030.52,South
+ORD-10523,2025-01-27,CUST-1056,Standing Desk Converter,Furniture,2,285.72,571.44,370.43,201.01,South
+ORD-10524,2025-01-27,CUST-1001,Wireless Noise-Canceling Headphones,Electronics,9,258.78,2329.02,1307.34,1021.68,East
+ORD-10525,2025-01-28,CUST-1144,Laptop Pro 15,Electronics,4,1171.67,4686.68,3166.57,1520.11,South
+ORD-10526,2025-01-28,CUST-1104,4K UltraSharp Monitor,Electronics,1,488.9,488.9,292.53,196.37,West
+ORD-10527,2025-01-29,CUST-1086,Executive Bookcase,Furniture,2,337.71,675.42,429.23,246.19,North
+ORD-10528,2025-01-29,CUST-1090,Smart Whiteboard Kit,Office Supplies,8,192.76,1542.08,784.76,757.32,North
+ORD-10529,2025-01-29,CUST-1103,Laptop Pro 15,Electronics,8,1239.45,9915.6,6290.35,3625.25,East
+ORD-10530,2025-01-30,CUST-1126,BI Analytics Suite License,Software,6,621.14,3726.84,957.67,2769.17,South
+ORD-10531,2025-01-30,CUST-1106,Standing Desk Converter,Furniture,7,290.69,2034.83,1180.96,853.87,North
+ORD-10532,2025-01-30,CUST-1081,USB-C Docking Station,Electronics,6,166.07,996.42,532.67,463.75,West
+ORD-10533,2025-01-31,CUST-1040,Smart Whiteboard Kit,Office Supplies,10,192.27,1922.7,1108.16,814.54,North
+ORD-10534,2025-02-01,CUST-1064,BI Analytics Suite License,Software,7,614.22,4299.54,1100.44,3199.1,South
+ORD-10535,2025-02-02,CUST-1142,Wireless Noise-Canceling Headphones,Electronics,3,239.92,719.76,391.88,327.88,East
+ORD-10536,2025-02-02,CUST-1039,Wireless Noise-Canceling Headphones,Electronics,4,245.3,981.2,586.57,394.63,East
+ORD-10537,2025-02-03,CUST-1098,Laser Toner Cartridge,Office Supplies,6,92.87,557.22,262.56,294.66,North
+ORD-10538,2025-02-03,CUST-1178,BI Analytics Suite License,Software,3,613.37,1840.11,485.54,1354.57,East
+ORD-10539,2025-02-05,CUST-1136,Executive Bookcase,Furniture,7,324.17,2269.19,1517.33,751.86,West
+ORD-10540,2025-02-06,CUST-1012,Smart Whiteboard Kit,Office Supplies,7,198.85,1391.95,777.31,614.64,North
+ORD-10541,2025-02-06,CUST-1144,USB-C Docking Station,Electronics,3,156.28,468.84,252.81,216.03,North
+ORD-10542,2025-02-06,CUST-1158,4K UltraSharp Monitor,Electronics,3,457.2,1371.6,905.0,466.6,North
+ORD-10543,2025-02-07,CUST-1138,Standing Desk Converter,Furniture,1,280.64,280.64,167.94,112.7,South
+ORD-10544,2025-02-07,CUST-1052,Premium Paper Ream (Box),Office Supplies,8,45.86,366.88,188.7,178.18,North
+ORD-10545,2025-02-07,CUST-1011,BI Analytics Suite License,Software,10,627.8,6278.0,1629.54,4648.46,North
+ORD-10546,2025-02-07,CUST-1133,Standing Desk Converter,Furniture,6,287.72,1726.32,1022.7,703.62,South
+ORD-10547,2025-02-08,CUST-1064,Executive Bookcase,Furniture,5,339.74,1698.7,1136.63,562.07,East
+ORD-10548,2025-02-08,CUST-1067,Premium Paper Ream (Box),Office Supplies,6,42.99,257.94,119.59,138.35,East
+ORD-10549,2025-02-10,CUST-1137,Ergonomic Mesh Chair,Furniture,5,386.6,1933.0,1112.55,820.45,East
+ORD-10550,2025-02-11,CUST-1012,4K UltraSharp Monitor,Electronics,6,466.19,2797.14,1866.79,930.35,South
+ORD-10551,2025-02-12,CUST-1075,Premium Paper Ream (Box),Office Supplies,4,43.7,174.8,91.81,82.99,East
+ORD-10552,2025-02-12,CUST-1119,USB-C Docking Station,Electronics,5,165.99,829.95,426.86,403.09,East
+ORD-10553,2025-02-12,CUST-1039,Laptop Pro 15,Electronics,5,1188.74,5943.7,4058.07,1885.63,North
+ORD-10554,2025-02-13,CUST-1023,USB-C Docking Station,Electronics,9,157.65,1418.85,727.23,691.62,East
+ORD-10555,2025-02-13,CUST-1161,USB-C Docking Station,Electronics,10,151.63,1516.3,803.8,712.5,North
+ORD-10556,2025-02-16,CUST-1022,Standing Desk Converter,Furniture,10,272.01,2720.1,1610.04,1110.06,North
+ORD-10557,2025-02-18,CUST-1023,Wireless Noise-Canceling Headphones,Electronics,5,249.72,1248.6,666.37,582.23,North
+ORD-10558,2025-02-18,CUST-1060,Wireless Noise-Canceling Headphones,Electronics,4,250.24,1000.96,585.05,415.91,North
+ORD-10559,2025-02-18,CUST-1128,Ergonomic Mesh Chair,Furniture,1,406.17,406.17,228.43,177.74,North
+ORD-10560,2025-02-19,CUST-1112,Wireless Noise-Canceling Headphones,Electronics,6,260.98,1565.88,924.24,641.64,West
+ORD-10561,2025-02-20,CUST-1157,Laser Toner Cartridge,Office Supplies,1,93.22,93.22,42.63,50.59,South
+ORD-10562,2025-02-21,CUST-1168,Premium Paper Ream (Box),Office Supplies,5,43.49,217.45,102.62,114.83,West
+ORD-10563,2025-02-21,CUST-1107,Standing Desk Converter,Furniture,4,283.15,1132.6,754.78,377.82,West
+ORD-10564,2025-02-22,CUST-1127,Laptop Pro 15,Electronics,7,1207.13,8449.91,5423.42,3026.49,South
+ORD-10565,2025-02-22,CUST-1149,Wireless Noise-Canceling Headphones,Electronics,7,247.91,1735.37,950.95,784.42,West
+ORD-10566,2025-02-22,CUST-1128,4K UltraSharp Monitor,Electronics,3,456.7,1370.1,946.93,423.17,North
+ORD-10567,2025-02-23,CUST-1031,BI Analytics Suite License,Software,2,609.43,1218.86,283.26,935.6,East
+ORD-10568,2025-02-23,CUST-1066,Premium Paper Ream (Box),Office Supplies,5,44.39,221.95,114.48,107.47,East
+ORD-10569,2025-02-24,CUST-1167,Executive Bookcase,Furniture,3,331.08,993.24,685.06,308.18,South
+ORD-10570,2025-02-24,CUST-1016,Laser Toner Cartridge,Office Supplies,8,87.41,699.28,321.94,377.34,North
+ORD-10571,2025-02-25,CUST-1179,Wireless Noise-Canceling Headphones,Electronics,10,242.09,2420.9,1474.86,946.04,North
+ORD-10572,2025-02-26,CUST-1059,4K UltraSharp Monitor,Electronics,2,475.09,950.18,637.14,313.04,West
+ORD-10573,2025-02-26,CUST-1034,Premium Paper Ream (Box),Office Supplies,9,42.48,382.32,199.62,182.7,West
+ORD-10574,2025-02-27,CUST-1061,Wireless Noise-Canceling Headphones,Electronics,2,249.45,498.9,273.48,225.42,North
+ORD-10575,2025-02-27,CUST-1119,USB-C Docking Station,Electronics,3,165.58,496.74,270.59,226.15,North
+ORD-10576,2025-03-01,CUST-1047,Cloud Backup Annual Plan,Software,2,301.76,603.52,182.3,421.22,South
+ORD-10577,2025-03-01,CUST-1046,BI Analytics Suite License,Software,3,603.42,1810.26,429.63,1380.63,East
+ORD-10578,2025-03-01,CUST-1168,Standing Desk Converter,Furniture,3,268.63,805.89,500.11,305.78,East
+ORD-10579,2025-03-02,CUST-1111,4K UltraSharp Monitor,Electronics,7,489.06,3423.42,2266.76,1156.66,East
+ORD-10580,2025-03-02,CUST-1018,BI Analytics Suite License,Software,8,585.72,4685.76,1191.35,3494.41,North
+ORD-10581,2025-03-02,CUST-1168,Laser Toner Cartridge,Office Supplies,3,85.09,255.27,123.49,131.78,East
+ORD-10582,2025-03-03,CUST-1148,Wireless Noise-Canceling Headphones,Electronics,10,256.24,2562.4,1440.9,1121.5,South
+ORD-10583,2025-03-03,CUST-1024,BI Analytics Suite License,Software,6,597.38,3584.28,918.31,2665.97,West
+ORD-10584,2025-03-04,CUST-1150,4K UltraSharp Monitor,Electronics,7,459.75,3218.25,2090.69,1127.56,North
+ORD-10585,2025-03-04,CUST-1119,USB-C Docking Station,Electronics,8,152.39,1219.12,661.78,557.34,North
+ORD-10586,2025-03-04,CUST-1136,Premium Paper Ream (Box),Office Supplies,8,42.15,337.2,163.01,174.19,West
+ORD-10587,2025-03-04,CUST-1158,Standing Desk Converter,Furniture,8,284.53,2276.24,1361.28,914.96,West
+ORD-10588,2025-03-05,CUST-1059,Laser Toner Cartridge,Office Supplies,6,85.36,512.16,235.4,276.76,South
+ORD-10589,2025-03-05,CUST-1032,Ergonomic Mesh Chair,Furniture,8,388.0,3104.0,1883.48,1220.52,North
+ORD-10590,2025-03-05,CUST-1155,USB-C Docking Station,Electronics,9,155.29,1397.61,738.67,658.94,South
+ORD-10591,2025-03-06,CUST-1069,Standing Desk Converter,Furniture,8,266.85,2134.8,1271.46,863.34,West
+ORD-10592,2025-03-06,CUST-1112,4K UltraSharp Monitor,Electronics,8,488.87,3910.96,2304.77,1606.19,North
+ORD-10593,2025-03-07,CUST-1122,Executive Bookcase,Furniture,7,325.04,2275.28,1579.33,695.95,South
+ORD-10594,2025-03-09,CUST-1176,Smart Whiteboard Kit,Office Supplies,3,203.97,611.91,334.45,277.46,East
+ORD-10595,2025-03-09,CUST-1088,Laser Toner Cartridge,Office Supplies,10,86.76,867.6,442.21,425.39,East
+ORD-10596,2025-03-10,CUST-1111,Wireless Noise-Canceling Headphones,Electronics,7,256.04,1792.28,1038.78,753.5,East
+ORD-10597,2025-03-10,CUST-1042,4K UltraSharp Monitor,Electronics,2,465.38,930.76,573.76,357.0,South
+ORD-10598,2025-03-10,CUST-1159,Premium Paper Ream (Box),Office Supplies,2,42.88,85.76,42.02,43.74,South
+ORD-10599,2025-03-10,CUST-1012,BI Analytics Suite License,Software,5,579.95,2899.75,751.8,2147.95,North
+ORD-10600,2025-03-11,CUST-1147,Standing Desk Converter,Furniture,1,291.95,291.95,187.48,104.47,West
+ORD-10601,2025-03-11,CUST-1016,Laptop Pro 15,Electronics,10,1179.52,11795.2,8163.13,3632.07,North
+ORD-10602,2025-03-11,CUST-1021,Premium Paper Ream (Box),Office Supplies,3,42.78,128.34,65.81,62.53,East
+ORD-10603,2025-03-13,CUST-1084,Smart Whiteboard Kit,Office Supplies,8,195.34,1562.72,818.96,743.76,South
+ORD-10604,2025-03-13,CUST-1158,Standing Desk Converter,Furniture,4,290.69,1162.76,768.9,393.86,West
+ORD-10605,2025-03-14,CUST-1048,Ergonomic Mesh Chair,Furniture,10,387.66,3876.6,2157.55,1719.05,South
+ORD-10606,2025-03-14,CUST-1031,Wireless Noise-Canceling Headphones,Electronics,2,242.97,485.94,302.28,183.66,North
+ORD-10607,2025-03-15,CUST-1011,Laptop Pro 15,Electronics,10,1230.27,12302.7,8554.5,3748.2,South
+ORD-10608,2025-03-15,CUST-1034,Laser Toner Cartridge,Office Supplies,5,90.3,451.5,231.9,219.6,South
+ORD-10609,2025-03-15,CUST-1001,Laser Toner Cartridge,Office Supplies,3,90.88,272.64,134.14,138.5,East
+ORD-10610,2025-03-16,CUST-1122,Standing Desk Converter,Furniture,8,269.5,2156.0,1287.66,868.34,North
+ORD-10611,2025-03-16,CUST-1143,Premium Paper Ream (Box),Office Supplies,2,43.26,86.52,42.09,44.43,North
+ORD-10612,2025-03-16,CUST-1098,Standing Desk Converter,Furniture,3,270.43,811.29,473.13,338.16,East
+ORD-10613,2025-03-17,CUST-1098,Laser Toner Cartridge,Office Supplies,10,88.35,883.5,451.3,432.2,North
+ORD-10614,2025-03-18,CUST-1137,Wireless Noise-Canceling Headphones,Electronics,6,254.51,1527.06,934.31,592.75,North
+ORD-10615,2025-03-18,CUST-1108,Laptop Pro 15,Electronics,8,1184.2,9473.6,6239.34,3234.26,West
+ORD-10616,2025-03-21,CUST-1149,4K UltraSharp Monitor,Electronics,3,458.1,1374.3,899.18,475.12,East
+ORD-10617,2025-03-22,CUST-1061,Laptop Pro 15,Electronics,8,1241.98,9935.84,6414.54,3521.3,East
+ORD-10618,2025-03-22,CUST-1023,Laptop Pro 15,Electronics,9,1181.48,10633.32,6867.55,3765.77,South
+ORD-10619,2025-03-25,CUST-1084,Laptop Pro 15,Electronics,1,1145.87,1145.87,831.06,314.81,West
+ORD-10620,2025-03-26,CUST-1026,USB-C Docking Station,Electronics,10,166.38,1663.8,894.93,768.87,East
+ORD-10621,2025-03-27,CUST-1098,Laptop Pro 15,Electronics,7,1150.58,8054.06,5203.85,2850.21,East
+ORD-10622,2025-03-27,CUST-1121,Laptop Pro 15,Electronics,7,1257.34,8801.38,6186.76,2614.62,West
+ORD-10623,2025-03-27,CUST-1133,Standing Desk Converter,Furniture,7,266.17,1863.19,1223.01,640.18,North
+ORD-10624,2025-03-27,CUST-1169,Ergonomic Mesh Chair,Furniture,7,389.28,2724.96,1571.49,1153.47,South
+ORD-10625,2025-03-28,CUST-1170,Smart Whiteboard Kit,Office Supplies,2,190.2,380.4,195.18,185.22,West
+ORD-10626,2025-03-29,CUST-1052,Laser Toner Cartridge,Office Supplies,6,85.83,514.98,235.13,279.85,North
+ORD-10627,2025-03-29,CUST-1137,4K UltraSharp Monitor,Electronics,6,488.58,2931.48,1920.54,1010.94,East
+ORD-10628,2025-03-29,CUST-1028,Ergonomic Mesh Chair,Furniture,6,373.21,2239.26,1436.38,802.88,East
+ORD-10629,2025-03-30,CUST-1095,USB-C Docking Station,Electronics,10,165.63,1656.3,881.86,774.44,South
+ORD-10630,2025-03-30,CUST-1012,Cloud Backup Annual Plan,Software,3,284.16,852.48,239.76,612.72,North
+ORD-10631,2025-03-31,CUST-1176,Premium Paper Ream (Box),Office Supplies,4,44.89,179.56,93.96,85.6,North
+ORD-10632,2025-03-31,CUST-1064,Premium Paper Ream (Box),Office Supplies,3,45.09,135.27,62.36,72.91,North
+ORD-10633,2025-03-31,CUST-1007,Laptop Pro 15,Electronics,4,1171.93,4687.72,3346.71,1341.01,East
+ORD-10634,2025-03-31,CUST-1146,Smart Whiteboard Kit,Office Supplies,8,191.82,1534.56,867.93,666.63,North
+ORD-10635,2025-04-01,CUST-1043,USB-C Docking Station,Electronics,7,158.74,1111.18,572.21,538.97,South
+ORD-10636,2025-04-02,CUST-1030,Wireless Noise-Canceling Headphones,Electronics,6,239.04,1434.24,782.95,651.29,West
+ORD-10637,2025-04-04,CUST-1119,4K UltraSharp Monitor,Electronics,3,472.06,1416.18,880.55,535.63,East
+ORD-10638,2025-04-04,CUST-1054,BI Analytics Suite License,Software,8,624.11,4992.88,1171.3,3821.58,East
+ORD-10639,2025-04-04,CUST-1055,USB-C Docking Station,Electronics,4,163.8,655.2,361.39,293.81,West
+ORD-10640,2025-04-05,CUST-1049,Standing Desk Converter,Furniture,5,280.48,1402.4,867.95,534.45,North
+ORD-10641,2025-04-06,CUST-1050,USB-C Docking Station,Electronics,9,152.66,1373.94,692.59,681.35,North
+ORD-10642,2025-04-07,CUST-1126,Executive Bookcase,Furniture,2,315.16,630.32,381.64,248.68,South
+ORD-10643,2025-04-07,CUST-1177,BI Analytics Suite License,Software,4,582.71,2330.84,553.69,1777.15,West
+ORD-10644,2025-04-08,CUST-1173,Smart Whiteboard Kit,Office Supplies,10,191.84,1918.4,1071.12,847.28,East
+ORD-10645,2025-04-09,CUST-1033,Laser Toner Cartridge,Office Supplies,8,90.82,726.56,366.59,359.97,South
+ORD-10646,2025-04-09,CUST-1019,Standing Desk Converter,Furniture,10,274.08,2740.8,1744.06,996.74,North
+ORD-10647,2025-04-10,CUST-1151,Laptop Pro 15,Electronics,3,1150.35,3451.05,2230.59,1220.46,East
+ORD-10648,2025-04-11,CUST-1017,Premium Paper Ream (Box),Office Supplies,1,43.65,43.65,21.59,22.06,South
+ORD-10649,2025-04-12,CUST-1043,Premium Paper Ream (Box),Office Supplies,8,44.35,354.8,177.16,177.64,West
+ORD-10650,2025-04-12,CUST-1090,Standing Desk Converter,Furniture,10,286.15,2861.5,1768.23,1093.27,North
+ORD-10651,2025-04-13,CUST-1157,Wireless Noise-Canceling Headphones,Electronics,10,244.5,2445.0,1362.72,1082.28,East
+ORD-10652,2025-04-13,CUST-1012,Cloud Backup Annual Plan,Software,10,285.47,2854.7,791.39,2063.31,East
+ORD-10653,2025-04-14,CUST-1096,USB-C Docking Station,Electronics,1,165.89,165.89,92.29,73.6,East
+ORD-10654,2025-04-14,CUST-1012,Executive Bookcase,Furniture,5,322.15,1610.75,1086.77,523.98,North
+ORD-10655,2025-04-14,CUST-1176,Wireless Noise-Canceling Headphones,Electronics,1,244.3,244.3,130.64,113.66,East
+ORD-10656,2025-04-15,CUST-1109,Standing Desk Converter,Furniture,6,287.41,1724.46,1128.5,595.96,South
+ORD-10657,2025-04-17,CUST-1013,Wireless Noise-Canceling Headphones,Electronics,9,249.16,2242.44,1242.98,999.46,North
+ORD-10658,2025-04-19,CUST-1044,Cloud Backup Annual Plan,Software,1,284.83,284.83,83.63,201.2,South
+ORD-10659,2025-04-19,CUST-1163,Ergonomic Mesh Chair,Furniture,6,403.9,2423.4,1405.73,1017.67,South
+ORD-10660,2025-04-23,CUST-1029,Executive Bookcase,Furniture,4,339.59,1358.36,826.92,531.44,South
+ORD-10661,2025-04-23,CUST-1159,Standing Desk Converter,Furniture,7,287.25,2010.75,1264.54,746.21,South
+ORD-10662,2025-04-27,CUST-1021,Smart Whiteboard Kit,Office Supplies,6,189.7,1138.2,579.81,558.39,South
+ORD-10663,2025-04-29,CUST-1169,4K UltraSharp Monitor,Electronics,5,472.12,2360.6,1525.43,835.17,East
+ORD-10664,2025-04-30,CUST-1058,Standing Desk Converter,Furniture,9,283.66,2552.94,1543.88,1009.06,East
+ORD-10665,2025-05-01,CUST-1106,BI Analytics Suite License,Software,6,587.9,3527.4,857.91,2669.49,East
+ORD-10666,2025-05-02,CUST-1080,Laser Toner Cartridge,Office Supplies,4,85.75,343.0,174.98,168.02,North
+ORD-10667,2025-05-02,CUST-1131,BI Analytics Suite License,Software,9,578.82,5209.38,1303.86,3905.52,North
+ORD-10668,2025-05-02,CUST-1082,Standing Desk Converter,Furniture,6,290.59,1743.54,1159.56,583.98,North
+ORD-10669,2025-05-03,CUST-1094,Wireless Noise-Canceling Headphones,Electronics,9,259.52,2335.68,1367.01,968.67,East
+ORD-10670,2025-05-03,CUST-1171,4K UltraSharp Monitor,Electronics,10,481.35,4813.5,3050.71,1762.79,North
+ORD-10671,2025-05-03,CUST-1117,BI Analytics Suite License,Software,2,610.9,1221.8,328.62,893.18,East
+ORD-10672,2025-05-05,CUST-1014,Laptop Pro 15,Electronics,9,1250.19,11251.71,7173.94,4077.77,East
+ORD-10673,2025-05-06,CUST-1080,Standing Desk Converter,Furniture,7,266.97,1868.79,1220.65,648.14,West
+ORD-10674,2025-05-06,CUST-1147,Executive Bookcase,Furniture,9,341.44,3072.96,2002.51,1070.45,North
+ORD-10675,2025-05-07,CUST-1180,BI Analytics Suite License,Software,6,575.09,3450.54,884.56,2565.98,South
+ORD-10676,2025-05-08,CUST-1054,Wireless Noise-Canceling Headphones,Electronics,5,237.9,1189.5,660.34,529.16,East
+ORD-10677,2025-05-08,CUST-1051,Laptop Pro 15,Electronics,8,1145.92,9167.36,6583.18,2584.18,South
+ORD-10678,2025-05-10,CUST-1073,BI Analytics Suite License,Software,2,608.52,1217.04,287.43,929.61,South
+ORD-10679,2025-05-10,CUST-1078,Laser Toner Cartridge,Office Supplies,1,92.37,92.37,47.35,45.02,East
+ORD-10680,2025-05-11,CUST-1178,Smart Whiteboard Kit,Office Supplies,10,200.15,2001.5,1056.42,945.08,North
+ORD-10681,2025-05-15,CUST-1080,Wireless Noise-Canceling Headphones,Electronics,6,244.74,1468.44,827.49,640.95,East
+ORD-10682,2025-05-16,CUST-1034,Laptop Pro 15,Electronics,8,1170.71,9365.68,5900.37,3465.31,South
+ORD-10683,2025-05-16,CUST-1126,Wireless Noise-Canceling Headphones,Electronics,9,244.93,2204.37,1315.17,889.2,South
+ORD-10684,2025-05-16,CUST-1125,Smart Whiteboard Kit,Office Supplies,1,205.4,205.4,114.04,91.36,North
+ORD-10685,2025-05-17,CUST-1054,Laptop Pro 15,Electronics,1,1257.85,1257.85,893.97,363.88,West
+ORD-10686,2025-05-18,CUST-1143,Cloud Backup Annual Plan,Software,1,284.66,284.66,84.73,199.93,East
+ORD-10687,2025-05-18,CUST-1017,Ergonomic Mesh Chair,Furniture,1,380.76,380.76,237.64,143.12,East
+ORD-10688,2025-05-19,CUST-1056,Smart Whiteboard Kit,Office Supplies,5,195.04,975.2,576.42,398.78,South
+ORD-10689,2025-05-19,CUST-1068,Executive Bookcase,Furniture,5,330.72,1653.6,1059.28,594.32,South
+ORD-10690,2025-05-20,CUST-1164,Executive Bookcase,Furniture,5,339.75,1698.75,1180.53,518.22,East
+ORD-10691,2025-05-20,CUST-1163,USB-C Docking Station,Electronics,5,162.26,811.3,444.71,366.59,East
+ORD-10692,2025-05-20,CUST-1122,Executive Bookcase,Furniture,3,337.22,1011.66,683.48,328.18,North
+ORD-10693,2025-05-21,CUST-1173,Premium Paper Ream (Box),Office Supplies,5,44.39,221.95,102.14,119.81,East
+ORD-10694,2025-05-21,CUST-1147,BI Analytics Suite License,Software,6,576.79,3460.74,895.23,2565.51,East
+ORD-10695,2025-05-21,CUST-1175,Ergonomic Mesh Chair,Furniture,4,402.78,1611.12,953.37,657.75,North
+ORD-10696,2025-05-21,CUST-1130,Executive Bookcase,Furniture,10,333.77,3337.7,2192.8,1144.9,South
+ORD-10697,2025-05-22,CUST-1094,Standing Desk Converter,Furniture,9,284.06,2556.54,1528.77,1027.77,East
+ORD-10698,2025-05-22,CUST-1175,Cloud Backup Annual Plan,Software,3,313.59,940.77,301.15,639.62,East
+ORD-10699,2025-05-24,CUST-1146,BI Analytics Suite License,Software,7,579.36,4055.52,1020.91,3034.61,South
+ORD-10700,2025-05-24,CUST-1020,Smart Whiteboard Kit,Office Supplies,9,206.33,1856.97,1001.88,855.09,South
+ORD-10701,2025-05-25,CUST-1069,Cloud Backup Annual Plan,Software,5,287.3,1436.5,407.06,1029.44,South
+ORD-10702,2025-05-25,CUST-1003,BI Analytics Suite License,Software,10,571.97,5719.7,1423.86,4295.84,North
+ORD-10703,2025-05-26,CUST-1129,Premium Paper Ream (Box),Office Supplies,8,45.3,362.4,173.32,189.08,North
+ORD-10704,2025-05-26,CUST-1160,Premium Paper Ream (Box),Office Supplies,4,43.14,172.56,86.89,85.67,West
+ORD-10705,2025-05-27,CUST-1076,Standing Desk Converter,Furniture,3,274.26,822.78,507.75,315.03,West
+ORD-10706,2025-05-27,CUST-1154,Standing Desk Converter,Furniture,3,268.24,804.72,527.96,276.76,East
+ORD-10707,2025-05-27,CUST-1008,USB-C Docking Station,Electronics,4,159.31,637.24,320.36,316.88,South
+ORD-10708,2025-05-28,CUST-1113,Smart Whiteboard Kit,Office Supplies,6,207.47,1244.82,686.22,558.6,East
+ORD-10709,2025-05-28,CUST-1053,Premium Paper Ream (Box),Office Supplies,6,45.78,274.68,130.41,144.27,East
+ORD-10710,2025-05-29,CUST-1087,Cloud Backup Annual Plan,Software,1,309.79,309.79,97.95,211.84,South
+ORD-10711,2025-06-01,CUST-1161,4K UltraSharp Monitor,Electronics,8,461.78,3694.24,2291.32,1402.92,South
+ORD-10712,2025-06-02,CUST-1148,Standing Desk Converter,Furniture,2,275.85,551.7,328.74,222.96,East
+ORD-10713,2025-06-03,CUST-1113,Wireless Noise-Canceling Headphones,Electronics,1,255.62,255.62,155.19,100.43,East
+ORD-10714,2025-06-03,CUST-1145,Ergonomic Mesh Chair,Furniture,9,405.15,3646.35,2149.46,1496.89,South
+ORD-10715,2025-06-05,CUST-1011,Laser Toner Cartridge,Office Supplies,8,87.15,697.2,350.93,346.27,East
+ORD-10716,2025-06-05,CUST-1008,USB-C Docking Station,Electronics,3,152.43,457.29,256.73,200.56,West
+ORD-10717,2025-06-05,CUST-1123,Laser Toner Cartridge,Office Supplies,9,93.02,837.18,397.88,439.3,North
+ORD-10718,2025-06-06,CUST-1040,USB-C Docking Station,Electronics,10,159.02,1590.2,884.53,705.67,North
+ORD-10719,2025-06-08,CUST-1046,Executive Bookcase,Furniture,2,320.66,641.32,396.78,244.54,East
+ORD-10720,2025-06-08,CUST-1111,4K UltraSharp Monitor,Electronics,6,470.74,2824.44,1920.51,903.93,East
+ORD-10721,2025-06-08,CUST-1152,Executive Bookcase,Furniture,7,324.58,2272.06,1396.44,875.62,West
+ORD-10722,2025-06-08,CUST-1050,USB-C Docking Station,Electronics,3,160.94,482.82,249.09,233.73,West
+ORD-10723,2025-06-09,CUST-1038,Ergonomic Mesh Chair,Furniture,7,391.36,2739.52,1745.01,994.51,East
+ORD-10724,2025-06-09,CUST-1020,Laser Toner Cartridge,Office Supplies,3,86.24,258.72,133.43,125.29,East
+ORD-10725,2025-06-09,CUST-1103,Smart Whiteboard Kit,Office Supplies,5,200.77,1003.85,513.41,490.44,North
+ORD-10726,2025-06-10,CUST-1097,Smart Whiteboard Kit,Office Supplies,6,205.06,1230.36,652.51,577.85,North
+ORD-10727,2025-06-10,CUST-1121,Wireless Noise-Canceling Headphones,Electronics,9,240.94,2168.46,1167.52,1000.94,South
+ORD-10728,2025-06-10,CUST-1045,Smart Whiteboard Kit,Office Supplies,3,196.8,590.4,343.38,247.02,North
+ORD-10729,2025-06-12,CUST-1138,Cloud Backup Annual Plan,Software,3,293.3,879.9,251.43,628.47,North
+ORD-10730,2025-06-12,CUST-1076,USB-C Docking Station,Electronics,9,153.57,1382.13,762.34,619.79,North
+ORD-10731,2025-06-13,CUST-1045,4K UltraSharp Monitor,Electronics,3,498.56,1495.68,1016.97,478.71,North
+ORD-10732,2025-06-14,CUST-1039,Laser Toner Cartridge,Office Supplies,4,88.29,353.16,159.44,193.72,South
+ORD-10733,2025-06-14,CUST-1134,Wireless Noise-Canceling Headphones,Electronics,6,245.51,1473.06,869.52,603.54,South
+ORD-10734,2025-06-14,CUST-1159,USB-C Docking Station,Electronics,8,163.62,1308.96,661.28,647.68,East
+ORD-10735,2025-06-14,CUST-1001,USB-C Docking Station,Electronics,3,151.9,455.7,245.98,209.72,South
+ORD-10736,2025-06-15,CUST-1034,4K UltraSharp Monitor,Electronics,1,478.38,478.38,286.3,192.08,South
+ORD-10737,2025-06-16,CUST-1124,Ergonomic Mesh Chair,Furniture,10,393.48,3934.8,2316.08,1618.72,East
+ORD-10738,2025-06-17,CUST-1098,Laptop Pro 15,Electronics,8,1150.11,9200.88,6508.81,2692.07,South
+ORD-10739,2025-06-17,CUST-1007,USB-C Docking Station,Electronics,3,151.8,455.4,218.8,236.6,West
+ORD-10740,2025-06-19,CUST-1104,Standing Desk Converter,Furniture,5,271.86,1359.3,867.62,491.68,North
+ORD-10741,2025-06-21,CUST-1147,Laptop Pro 15,Electronics,2,1178.77,2357.54,1646.76,710.78,East
+ORD-10742,2025-06-22,CUST-1137,Standing Desk Converter,Furniture,2,289.26,578.52,386.93,191.59,East
+ORD-10743,2025-06-25,CUST-1074,BI Analytics Suite License,Software,9,618.91,5570.19,1443.85,4126.34,West
+ORD-10744,2025-06-26,CUST-1115,Smart Whiteboard Kit,Office Supplies,2,198.51,397.02,218.88,178.14,West
+ORD-10745,2025-06-26,CUST-1154,Wireless Noise-Canceling Headphones,Electronics,5,256.96,1284.8,780.88,503.92,North
+ORD-10746,2025-06-26,CUST-1137,Cloud Backup Annual Plan,Software,2,305.27,610.54,195.95,414.59,West
+ORD-10747,2025-06-28,CUST-1132,Standing Desk Converter,Furniture,6,281.21,1687.26,990.41,696.85,North
+ORD-10748,2025-06-28,CUST-1144,Cloud Backup Annual Plan,Software,10,305.72,3057.2,908.53,2148.67,North
+ORD-10749,2025-06-29,CUST-1003,Standing Desk Converter,Furniture,2,288.95,577.9,358.91,218.99,East
+ORD-10750,2025-06-29,CUST-1158,Wireless Noise-Canceling Headphones,Electronics,9,242.78,2185.02,1228.7,956.32,North

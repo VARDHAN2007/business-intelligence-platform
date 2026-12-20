@@ -1,0 +1,510 @@
+/* Nexora-Inspired 3D Neon Glassmorphism Theme for Streamlit */
+
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap');
+
+:root {
+    --bg: #080B14;
+    --bg2: #101727;
+    --cyan: #00F5FF;
+    --blue: #3B82F6;
+    --purple: #A855F7;
+    --pink: #FF3CAC;
+    --green: #00FF9D;
+    --tx: #FFFFFF;
+    --tx2: #A1A1AA;
+    --glass: rgba(16, 23, 39, 0.58);
+    --edge: rgba(255, 255, 255, 0.10);
+}
+
+/* Hide default left sidebar for primary navigation */
+[data-testid="stSidebar"],
+[data-testid="collapsedControl"] {
+    display: none;
+}
+
+/* Deep space background + subtle cyber grid */
+.stApp {
+    background:
+        radial-gradient(1200px 700px at 80% -10%, rgba(20, 32, 74, 0.85) 0%, transparent 60%),
+        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        var(--bg) !important;
+    background-size: 100% 100%, 56px 56px, 56px 56px, 100% 100% !important;
+    font-family: "Public Sans", system-ui, -apple-system, sans-serif;
+    color: var(--tx);
+}
+
+/* Ambient drifting neon orbs */
+.nexora-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.nexora-bg i {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(95px);
+    opacity: 0.30;
+    animation: nexora-drift 22s ease-in-out infinite alternate;
+}
+
+.nexora-bg i:nth-child(1) {
+    width: 420px;
+    height: 420px;
+    background: var(--purple);
+    left: -90px;
+    top: 18%;
+}
+
+.nexora-bg i:nth-child(2) {
+    width: 380px;
+    height: 380px;
+    background: var(--cyan);
+    right: -70px;
+    top: 42%;
+    animation-delay: -8s;
+    opacity: 0.20;
+}
+
+.nexora-bg i:nth-child(3) {
+    width: 320px;
+    height: 320px;
+    background: var(--pink);
+    left: 38%;
+    bottom: -120px;
+    animation-delay: -14s;
+    opacity: 0.18;
+}
+
+@keyframes nexora-drift {
+    to { transform: translate(70px, -50px) scale(1.15); }
+}
+
+.block-container {
+    position: relative;
+    z-index: 1;
+    padding-top: 1.25rem;
+    padding-bottom: 3rem;
+    max-width: 1320px;
+}
+
+h1, h2, h3, h4 {
+    font-family: "Chakra Petch", system-ui, sans-serif !important;
+    color: var(--tx) !important;
+    letter-spacing: 0.01em;
+}
+
+p, span, label {
+    color: var(--tx);
+}
+
+.stCaption, [data-testid="stCaptionContainer"] p {
+    color: var(--tx2) !important;
+}
+
+/* Glassmorphic 3D Header Banner */
+.bi-header {
+    background: rgba(16, 23, 39, 0.65);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border: 1px solid rgba(0, 245, 255, 0.22);
+    border-radius: 18px;
+    padding: 1.35rem 1.75rem;
+    margin-bottom: 1rem;
+    box-shadow:
+        0 18px 50px -18px rgba(0, 0, 0, 0.85),
+        0 0 32px -12px rgba(0, 245, 255, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.bi-header-left {
+    display: flex;
+    align-items: center;
+    gap: 1.15rem;
+    flex: 1 1 420px;
+}
+
+.bi-header h1 {
+    margin: 0;
+    font-size: 1.65rem;
+    font-weight: 700;
+    line-height: 1.15;
+    background: linear-gradient(90deg, var(--cyan), var(--purple) 55%, var(--pink));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent !important;
+}
+
+.bi-header p {
+    margin: 0.35rem 0 0 0;
+    font-size: 0.9rem;
+    color: var(--tx2);
+}
+
+.bi-badge {
+    background: rgba(0, 245, 255, 0.09);
+    border: 1px solid rgba(0, 245, 255, 0.35);
+    backdrop-filter: blur(8px);
+    color: var(--cyan);
+    padding: 0.45rem 0.95rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+    box-shadow: 0 0 18px -6px rgba(0, 245, 255, 0.45);
+}
+
+/* Mini 3D Floating Layer Stack (Nexora signature element) */
+.bi-stage {
+    width: 66px;
+    height: 66px;
+    perspective: 700px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+}
+
+.bi-stack {
+    position: relative;
+    width: 44px;
+    height: 44px;
+    transform-style: preserve-3d;
+    transform: rotateX(58deg) rotateZ(-35deg);
+    animation: nexora-float 5.5s ease-in-out infinite;
+}
+
+.bi-layer {
+    position: absolute;
+    inset: 0;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    background: linear-gradient(135deg, rgba(0, 245, 255, 0.24), rgba(168, 85, 247, 0.22));
+    box-shadow: 0 0 16px -4px var(--c, var(--cyan));
+}
+
+.bi-layer:nth-child(1) { transform: translateZ(0px); --c: #3B82F6; }
+.bi-layer:nth-child(2) { transform: translateZ(11px); --c: #00F5FF; }
+.bi-layer:nth-child(3) { transform: translateZ(22px); --c: #A855F7; }
+.bi-layer:nth-child(4) { transform: translateZ(33px); --c: #FF3CAC; }
+
+@keyframes nexora-float {
+    50% { transform: rotateX(58deg) rotateZ(-35deg) translateZ(6px); }
+}
+
+/* Top Navigation Bar Glass Container */
+.bi-nav-anchor + div[data-testid="stHorizontalBlock"] {
+    background: var(--glass);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border: 1px solid var(--edge);
+    border-radius: 16px;
+    padding: 0.5rem;
+    gap: 0.5rem;
+    box-shadow:
+        0 14px 36px -14px rgba(0, 0, 0, 0.75),
+        inset 0 1px 0 rgba(255, 255, 255, 0.10);
+}
+
+/* Inactive Navigation & Secondary Buttons */
+.bi-nav-anchor + div[data-testid="stHorizontalBlock"] button[kind="secondary"],
+.bi-nav-anchor + div[data-testid="stHorizontalBlock"] button[data-testid="stBaseButton-secondary"],
+div[data-testid="stButton"] button[kind="secondary"],
+div[data-testid="stButton"] button[data-testid="stBaseButton-secondary"] {
+    background: rgba(255, 255, 255, 0.04) !important;
+    color: var(--tx2) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 11px !important;
+    min-height: 44px !important;
+    padding: 0.45rem 0.75rem !important;
+    font-weight: 600 !important;
+    font-size: 0.86rem !important;
+    line-height: 1.2 !important;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.bi-nav-anchor + div[data-testid="stHorizontalBlock"] button[kind="secondary"] p,
+.bi-nav-anchor + div[data-testid="stHorizontalBlock"] button[data-testid="stBaseButton-secondary"] p,
+div[data-testid="stButton"] button[kind="secondary"] p,
+div[data-testid="stButton"] button[data-testid="stBaseButton-secondary"] p {
+    color: #CBD5E1 !important;
+    margin: 0 !important;
+    font-weight: 600 !important;
+}
+
+.bi-nav-anchor + div[data-testid="stHorizontalBlock"] button[kind="secondary"]:hover,
+.bi-nav-anchor + div[data-testid="stHorizontalBlock"] button[data-testid="stBaseButton-secondary"]:hover,
+div[data-testid="stButton"] button[kind="secondary"]:hover,
+div[data-testid="stButton"] button[data-testid="stBaseButton-secondary"]:hover {
+    background: rgba(255, 255, 255, 0.09) !important;
+    border-color: rgba(168, 85, 247, 0.55) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 0 22px -8px var(--purple) !important;
+}
+
+.bi-nav-anchor + div[data-testid="stHorizontalBlock"] button[kind="secondary"]:hover p,
+.bi-nav-anchor + div[data-testid="stHorizontalBlock"] button[data-testid="stBaseButton-secondary"]:hover p,
+div[data-testid="stButton"] button[kind="secondary"]:hover p,
+div[data-testid="stButton"] button[data-testid="stBaseButton-secondary"]:hover p {
+    color: #FFFFFF !important;
+}
+
+/* Active Navigation Button (Nexora .links a.on neon cyan style) */
+.bi-nav-anchor + div[data-testid="stHorizontalBlock"] button[kind="primary"],
+.bi-nav-anchor + div[data-testid="stHorizontalBlock"] button[data-testid="stBaseButton-primary"] {
+    background: rgba(0, 245, 255, 0.13) !important;
+    color: var(--cyan) !important;
+    border: 1px solid rgba(0, 245, 255, 0.45) !important;
+    border-radius: 11px !important;
+    min-height: 44px !important;
+    padding: 0.45rem 0.75rem !important;
+    box-shadow:
+        inset 0 -2px 0 var(--cyan),
+        0 0 20px -6px rgba(0, 245, 255, 0.65) !important;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.bi-nav-anchor + div[data-testid="stHorizontalBlock"] button[kind="primary"] p,
+.bi-nav-anchor + div[data-testid="stHorizontalBlock"] button[data-testid="stBaseButton-primary"] p {
+    color: var(--cyan) !important;
+    margin: 0 !important;
+    font-weight: 700 !important;
+}
+
+/* Primary Action & Download Buttons (Nexora cyan->blue gradient button) */
+div[data-testid="stButton"] button[kind="primary"],
+div[data-testid="stButton"] button[data-testid="stBaseButton-primary"],
+div[data-testid="stDownloadButton"] button {
+    background: linear-gradient(135deg, var(--cyan), var(--blue)) !important;
+    color: #04121a !important;
+    border: 0 !important;
+    border-radius: 12px !important;
+    min-height: 44px !important;
+    padding: 0.5rem 1rem !important;
+    box-shadow: 0 8px 24px -8px rgba(0, 245, 255, 0.7) !important;
+    transition: transform 0.18s ease, box-shadow 0.2s ease !important;
+}
+
+div[data-testid="stButton"] button[kind="primary"] p,
+div[data-testid="stButton"] button[data-testid="stBaseButton-primary"] p,
+div[data-testid="stDownloadButton"] button p {
+    color: #04121a !important;
+    margin: 0 !important;
+    font-weight: 700 !important;
+}
+
+div[data-testid="stButton"] button[kind="primary"]:hover,
+div[data-testid="stButton"] button[data-testid="stBaseButton-primary"]:hover,
+div[data-testid="stDownloadButton"] button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 32px -6px rgba(0, 245, 255, 0.95) !important;
+}
+
+button:active {
+    transform: translateY(1px) scale(0.98) !important;
+}
+
+/* 3D Neon Glassmorphism KPI Cards */
+.kpi-card {
+    position: relative;
+    background: var(--glass);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border: 1px solid var(--edge);
+    border-radius: 18px;
+    padding: 1.1rem 1.2rem;
+    box-shadow:
+        0 18px 45px -18px rgba(0, 0, 0, 0.8),
+        inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    transform-style: preserve-3d;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    height: 100%;
+    --k: var(--cyan);
+}
+
+.kpi-card:hover {
+    transform: translateY(-5px) perspective(900px) rotateX(2deg);
+    border-color: rgba(0, 245, 255, 0.55);
+    box-shadow:
+        0 26px 55px -20px rgba(0, 0, 0, 0.9),
+        0 0 32px -8px color-mix(in srgb, var(--k) 55%, transparent),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.kpi-card.accent-blue { --k: var(--blue); }
+.kpi-card.accent-emerald { --k: var(--green); }
+.kpi-card.accent-amber { --k: var(--purple); }
+.kpi-card.accent-cyan { --k: var(--pink); }
+
+.kpi-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.45rem;
+}
+
+.kpi-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--tx2);
+}
+
+.kpi-ico {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    background: color-mix(in srgb, var(--k) 16%, transparent);
+    color: var(--k);
+    box-shadow: 0 0 18px -6px var(--k);
+}
+
+.kpi-ico svg {
+    width: 18px;
+    height: 18px;
+}
+
+.kpi-value {
+    font-family: "Chakra Petch", system-ui, sans-serif;
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: var(--tx);
+    line-height: 1.15;
+    margin-bottom: 0.35rem;
+    text-shadow: 0 0 18px color-mix(in srgb, var(--k) 25%, transparent);
+}
+
+.kpi-sub {
+    font-size: 0.8rem;
+    color: var(--k);
+    font-weight: 500;
+}
+
+/* Glass Containers for Charts, Metrics, Expanders & Tables */
+[data-testid="stPlotlyChart"],
+[data-testid="stPyplot"] {
+    background: var(--glass);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border: 1px solid var(--edge);
+    border-radius: 18px;
+    padding: 0.85rem 1rem;
+    box-shadow:
+        0 18px 45px -18px rgba(0, 0, 0, 0.8),
+        inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    margin-bottom: 0.65rem;
+}
+
+[data-testid="stPlotlyChart"]:hover,
+[data-testid="stPyplot"]:hover {
+    border-color: rgba(0, 245, 255, 0.35);
+    box-shadow:
+        0 22px 50px -18px rgba(0, 0, 0, 0.9),
+        0 0 26px -10px rgba(0, 245, 255, 0.28);
+}
+
+[data-testid="stMetric"] {
+    background: var(--glass);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--edge);
+    border-radius: 14px;
+    padding: 0.85rem 1rem;
+    box-shadow: 0 12px 30px -16px rgba(0, 0, 0, 0.75);
+}
+
+[data-testid="stMetricLabel"] p {
+    color: var(--tx2) !important;
+}
+
+[data-testid="stMetricValue"] {
+    font-family: "Chakra Petch", system-ui, sans-serif !important;
+    color: var(--cyan) !important;
+}
+
+[data-testid="stExpander"] {
+    background: var(--glass);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--edge);
+    border-radius: 14px;
+    box-shadow: 0 12px 30px -16px rgba(0, 0, 0, 0.75);
+}
+
+/* File Uploader Drop Zone (Nexora .drop dashed cyan glow) */
+[data-testid="stFileUploaderDropzone"] {
+    background: rgba(0, 245, 255, 0.03) !important;
+    border: 1.5px dashed rgba(0, 245, 255, 0.42) !important;
+    border-radius: 14px !important;
+    transition: all 0.2s ease !important;
+}
+
+[data-testid="stFileUploaderDropzone"]:hover {
+    background: rgba(0, 245, 255, 0.08) !important;
+    border-color: var(--cyan) !important;
+    box-shadow: 0 0 26px -10px var(--cyan) !important;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--tx2);
+    border: 1px solid var(--edge);
+    border-radius: 10px;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.stTabs [aria-selected="true"] {
+    background: rgba(0, 245, 255, 0.14) !important;
+    color: var(--cyan) !important;
+    border-color: rgba(0, 245, 255, 0.5) !important;
+    box-shadow: 0 0 16px -6px rgba(0, 245, 255, 0.5) !important;
+}
+
+hr {
+    border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+@media (max-width: 992px) {
+    .bi-nav-anchor + div[data-testid="stHorizontalBlock"] {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 768px) {
+    .bi-header {
+        padding: 1rem 1.15rem;
+    }
+    .bi-header h1 {
+        font-size: 1.3rem;
+    }
+    .bi-stage {
+        display: none;
+    }
+    .kpi-value {
+        font-size: 1.35rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nexora-bg i, .bi-stack, .kpi-card {
+        animation: none !important;
+        transition: none !important;
+    }
+}
